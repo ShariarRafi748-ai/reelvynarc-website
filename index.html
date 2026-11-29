@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Generator</title>
+  <meta name="description" content="Download Reelvyn ARC for Windows. Create AI-powered video clips and YouTube Shorts with automatic moment detection, smart captions, and local video processing." />
+  <link rel="canonical" href="https://reelvynarc.tech/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#07050e" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="application-name" content="Reelvyn ARC" />
+  <!-- OWNER: paste your Google Search Console verification tag here if you choose the "HTML tag" method -->
+  <!-- <meta name="google-site-verification" content="YOUR_CODE_HERE" /> -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Reelvyn ARC" />
+  <meta property="og:url" content="https://reelvynarc.tech/" />
+  <meta property="og:title" content="Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Generator" />
+  <meta property="og:description" content="Turn long videos into Shorts with AI on your Windows PC. Automatic moment detection, smart captions, 9:16 export and local processing — no API key required." />
+  <meta property="og:image" content="https://reelvynarc.tech/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Reelvyn ARC RA logo with the text: Turn long videos into Shorts with AI on your Windows PC." />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Generator" />
+  <meta name="twitter:description" content="Turn long videos into Shorts with AI on your Windows PC. Automatic moment detection, smart captions and local processing." />
+  <meta name="twitter:image" content="https://reelvynarc.tech/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="Reelvyn ARC RA logo with the text: Turn long videos into Shorts with AI on your Windows PC." />
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preload" as="image" href="assets/ra-logo-256.png" imagesrcset="assets/ra-logo-256.png 1x, assets/ra-logo-512.png 2x" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data (accurate facts only: no ratings, reviews or download counts) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://reelvynarc.tech/#organization",
+        "name": "Reelvyn ARC",
+        "url": "https://reelvynarc.tech/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://reelvynarc.tech/assets/ra-logo-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://reelvynarc.tech/#website",
+        "name": "Reelvyn ARC",
+        "url": "https://reelvynarc.tech/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://reelvynarc.tech/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://reelvynarc.tech/#software",
+        "name": "Reelvyn ARC",
+        "alternateName": "Reelvyn ARC – AI Highlight Shorts Studio",
+        "description": "Windows desktop application that uses local AI to find engaging moments in long videos and turn them into vertical Shorts with burned-in captions.",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Video editing software",
+        "operatingSystem": "Windows 10 (64-bit, version 1903 or later), Windows 11 (64-bit)",
+        "softwareVersion": "1.0.0",
+        "fileSize": "324 MB",
+        "memoryRequirements": "8 GB RAM minimum, 16 GB recommended",
+        "storageRequirements": "About 800 MB for installation plus about 2 GB working space",
+        "image": "https://reelvynarc.tech/assets/ra-logo-512.png",
+        "url": "https://reelvynarc.tech/",
+        "publisher": { "@id": "https://reelvynarc.tech/#organization" },
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "AI highlight detection using speech transcription, semantic scoring, audio reaction and visual analysis",
+          "Automatic Shorts generation from long videos",
+          "Burned-in word-highlight captions and SRT subtitle files (English)",
+          "9:16 vertical export at 1080x1920",
+          "Facecam layouts, reaction zoom and custom logo watermark",
+          "Export multiple Shorts from one video and download them as a ZIP",
+          "Built-in Local AI mode with no API key required",
+          "Optional Google Gemini API integration"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://reelvynarc.tech/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Reelvyn ARC free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Reelvyn ARC is free to use. It has no account, subscription or license key." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an API key to use Reelvyn ARC?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Reelvyn ARC uses its built-in Local AI mode by default, which needs no API key. You can optionally add your own Google Gemini API key for additional context-aware scoring." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Reelvyn ARC work offline?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, when you process local video files in Local AI mode. Processing YouTube or Twitch URLs, the optional Gemini mode and the optional base.en speech model download need an internet connection." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which video sources are supported?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Public YouTube videos, Twitch VODs and local video files such as MP4, MKV, MOV, WEBM, M4V and AVI." }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the system requirements?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Windows 10 (64-bit, version 1903 or later) or Windows 11 (64-bit), a 64-bit CPU with AVX2, 8 GB RAM (16 GB recommended) and about 800 MB of disk space plus working space for clips." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-atmosphere" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Reelvyn ARC home">
+        <img src="assets/favicon-32.png" srcset="assets/favicon-32.png 1x, assets/icon-192.png 2x" width="34" height="34" alt="Reelvyn ARC RA logo" />
+        <span>Reelvyn ARC</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span></button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#download" class="nav-cta">Download</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-logo-wrap">
+          <img class="hero-logo" src="assets/ra-logo-256.png" srcset="assets/ra-logo-256.png 1x, assets/ra-logo-512.png 2x" width="210" height="210" alt="Reelvyn ARC RA logo" fetchpriority="high" />
+        </div>
+
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> AI Shorts Generator for Windows</p>
+        <h1 id="hero-title">Reelvyn ARC</h1>
+        <p class="tagline">Turn Long Videos into <em>Viral Shorts</em> with AI.</p>
+        <p class="lead">Your personal AI-powered video clipping studio. Discover exciting moments, create engaging Shorts, and export ready-to-publish videos — directly from your PC.</p>
+
+        <div class="hero-actions">
+          <!-- OWNER: DOWNLOAD_URL — add href="https://github.com/<owner>/<repo>/releases/download/v1.0.0/ReelvynARC-Setup-1.0.0-win64.exe" and remove role="button" aria-disabled="true" data-pending="true" title="..." once the release is published -->
+          <a class="btn btn-primary js-download" role="button" aria-disabled="true" data-pending="true" title="Official Windows installer release link coming soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m6 11 6 6 6-6"/><path d="M5 20h14"/></svg>
+            Download for Windows
+          </a>
+          <p class="download-meta">Version 1.0.0 · Windows 10 / 11 (64-bit) · 324 MB installer</p>
+        </div>
+
+        <ul class="badges" aria-label="Highlights">
+          <li class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free to Use</li>
+          <li class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No Mandatory API Key</li>
+          <li class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Local Processing</li>
+        </ul>
+
+        <!-- Illustrative app preview (decorative, not a screenshot) -->
+        <div class="preview reveal" aria-hidden="true">
+          <div class="preview-inner">
+            <div class="preview-bar"><i></i><i></i><i></i><span>Reelvyn ARC — AI Highlight Shorts Studio</span></div>
+            <div class="preview-body">
+              <div class="pv-source">
+                <span class="pv-label">Source video · analyzing audio, speech &amp; visuals</span>
+                <div class="pv-play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+                <div class="pv-wave">
+                  <b style="height:30%;animation-delay:-.1s"></b><b style="height:45%;animation-delay:-.3s"></b><b style="height:35%;animation-delay:-.5s"></b><b style="height:55%;animation-delay:-.2s"></b><b style="height:40%;animation-delay:-.6s"></b><b class="hot" style="height:90%;animation-delay:-.4s"></b><b class="hot" style="height:100%;animation-delay:-.1s"></b><b class="hot" style="height:80%;animation-delay:-.7s"></b><b style="height:42%;animation-delay:-.3s"></b><b style="height:30%;animation-delay:-.5s"></b><b style="height:38%;animation-delay:-.2s"></b><b style="height:50%;animation-delay:-.8s"></b><b style="height:34%;animation-delay:-.4s"></b><b class="hot" style="height:85%;animation-delay:-.6s"></b><b class="hot" style="height:95%;animation-delay:-.2s"></b><b style="height:44%;animation-delay:-.1s"></b><b style="height:28%;animation-delay:-.5s"></b><b style="height:36%;animation-delay:-.3s"></b><b style="height:48%;animation-delay:-.7s"></b><b style="height:32%;animation-delay:-.4s"></b>
+                </div>
+              </div>
+              <div class="pv-clips">
+                <div class="pv-clip"><span class="pv-thumb"></span><div class="pv-meta"><strong>Moment 01 · Reaction</strong><small>28s · 9:16 · captions</small><div class="pv-bar"><i style="width:92%"></i></div></div></div>
+                <div class="pv-clip"><span class="pv-thumb"></span><div class="pv-meta"><strong>Moment 02 · Humor</strong><small>24s · 9:16 · captions</small><div class="pv-bar"><i style="width:81%"></i></div></div></div>
+                <div class="pv-clip"><span class="pv-thumb"></span><div class="pv-meta"><strong>Moment 03 · Surprise</strong><small>30s · 9:16 · captions</small><div class="pv-bar"><i style="width:74%"></i></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Features</span>
+          <h2 id="features-title">AI video clipping software, built for your PC</h2>
+          <p>Reelvyn ARC is a free AI Shorts generator for Windows. It finds the moments worth sharing in long videos and turns them into vertical clips with captions.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
+            <h3>Free to Use</h3>
+            <p>Use Reelvyn ARC without a subscription. You don't need an account or a license key.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3"/><path d="m16 7 3 3"/><path d="M3 3l18 18"/></svg></div>
+            <h3>No Mandatory API Key</h3>
+            <p>The built-in Local AI mode works out of the box, with no external API key to set up. You can optionally connect your own Google Gemini key for extra context-aware scoring.</p>
+            <span class="tag optional">Gemini integration is optional</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+            <h3>Local Processing</h3>
+            <p>Transcription, AI scoring, face detection and rendering run on your Windows computer. With local video files, it works fully offline.</p>
+            <span class="tag">Offline with local files</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-5 3.6L16.5 20 12 16.6 7.5 20 9 13.6 4 10l6.1-1.2Z"/></svg></div>
+            <h3>AI-Powered Moment Detection</h3>
+            <p>Combines speech transcription, semantic context scoring, audio reaction analysis and visual/facecam analysis to rank potentially engaging moments.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h8l-1 8 9-12h-8Z"/></svg></div>
+            <h3>Automatic Shorts Generation</h3>
+            <p>Turns one long video into up to 25 Shorts per run, each 10–90 seconds long. Very long VODs are processed in resumable batches.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4"/><path d="M13 15h4"/><path d="M7 11h10"/></svg></div>
+            <h3>Smart Captions</h3>
+            <p>Burned-in captions with word-by-word highlighting, in several styles. An SRT subtitle file is saved with every clip. Captions are English only.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3>Vertical Video Export</h3>
+            <p>Export 9:16 videos at 1080×1920 for YouTube Shorts, Instagram Reels and TikTok. 4:5, 1:1 and 16:9 are also available.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></div>
+            <h3>Custom Editing</h3>
+            <p>Choose from facecam layouts (split screen, floating picture-in-picture, fill or full gameplay). Add reaction zoom, your own logo watermark and a streamer credit badge, then preview before export.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg></div>
+            <h3>Batch Export</h3>
+            <p>Render several Shorts from one video in a single run. Save them one at a time or download them all as a ZIP with their SRT files.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">How It Works</span>
+          <h2 id="how-title">From long video to Shorts in five steps</h2>
+          <p>Reelvyn ARC works as a long-video-to-Shorts converter: the AI does the searching, and you stay in control of the final cut.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step-visual"><span class="step-num">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+            <h3><small>01</small>Add Your Video</h3>
+            <p>Paste a YouTube or Twitch VOD link, or pick a local video file (MP4, MKV, MOV, WEBM and more).</p>
+          </li>
+          <li class="step reveal">
+            <div class="step-visual"><span class="step-num">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l3-8 4 16 3-8h7"/></svg></div>
+            <h3><small>02</small>AI Analysis</h3>
+            <p>Speech, audio reactions and visuals are analyzed to find interesting moments.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step-visual"><span class="step-num">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></div>
+            <h3><small>03</small>Discover Moments</h3>
+            <p>Review ranked clip candidates with scores, categories and transcript snippets.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step-visual"><span class="step-num">04</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+            <h3><small>04</small>Customize</h3>
+            <p>Pick a layout, captions, zoom and watermark, then preview your Shorts.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step-visual"><span class="step-num">05</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div>
+            <h3><small>05</small>Export</h3>
+            <p>Save your finished MP4 and SRT files to your computer, one by one or as a ZIP.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT / FAQ ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">About</span>
+          <h2 id="about-title">What is Reelvyn ARC?</h2>
+          <p>Reelvyn ARC is a desktop AI video clipping studio for Windows. It helps creators turn streams, gameplay and long-form videos into short vertical clips without editing every moment by hand.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3>How does it create Shorts?</h3>
+            <p>Reelvyn ARC transcribes the video and scores every section for highlight potential. It snaps each clip to natural sentence boundaries, then renders a vertical video with your chosen layout and captions using FFmpeg.</p>
+            <p>With auto-export on, Shorts are rendered as soon as ranking finishes. Turn it off to review and choose the clips yourself first.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>How does AI moment detection work?</h3>
+            <p>Several signals are combined: Whisper speech transcription with word timestamps, MiniLM semantic scoring for context such as humor or surprise, audio analysis of loudness and excitement, and YuNet facecam plus visual-motion analysis.</p>
+            <p>Each candidate gets a score broken down into audio, context, visual and completeness.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Why local processing?</h3>
+            <p>The AI models are included in the app and run on your own computer, so your videos aren't uploaded to a cloud editing service. Local video files can be processed completely offline.</p>
+            <p>Intel QuickSync hardware encoding is used when available, with automatic CPU fallback.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Do I need an API key?</h3>
+            <p>No. <strong>Local AI</strong> is the default mode and needs no key. If you want, you can add your own Google Gemini API key in settings for optional extra scoring. The key is stored encrypted on your PC.</p>
+            <p>Internet is only needed for YouTube/Twitch links, the optional Gemini mode, and the optional <code>base.en</code> speech model download.</p>
+          </article>
+        </div>
+
+        <div class="card requirements reveal">
+          <h3>System requirements</h3>
+          <table class="req-table">
+            <tbody>
+              <tr><th scope="row">Operating system</th><td>Windows 10 (64-bit, version 1903+) or Windows 11 (64-bit)</td></tr>
+              <tr><th scope="row">Processor</th><td>64-bit dual-core CPU with AVX2 · Intel Core i5 (10th Gen+) or AMD Ryzen 5+ recommended</td></tr>
+              <tr><th scope="row">Memory</th><td>8 GB RAM minimum · 16 GB recommended</td></tr>
+              <tr><th scope="row">Storage</th><td>About 800 MB for the app plus about 2 GB working space</td></tr>
+              <tr><th scope="row">Language</th><td>English speech and captions</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOWNLOAD ================= -->
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <div class="cta reveal">
+          <img src="assets/ra-logo-256.png" width="88" height="88" alt="Reelvyn ARC RA logo" loading="lazy" />
+          <h2 id="download-title">Download Reelvyn ARC for Windows</h2>
+          <p>Get the free AI video clipper for your PC. Python, FFmpeg and the AI models are all included in the installer.</p>
+          <!-- OWNER: DOWNLOAD_URL — add href="https://github.com/<owner>/<repo>/releases/download/v1.0.0/ReelvynARC-Setup-1.0.0-win64.exe" and remove role="button" aria-disabled="true" data-pending="true" title="..." once the release is published -->
+          <a class="btn btn-primary js-download" role="button" aria-disabled="true" data-pending="true" title="Official Windows installer release link coming soon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m6 11 6 6 6-6"/><path d="M5 20h14"/></svg>
+            Download for Windows
+          </a>
+          <p class="download-meta" style="margin:14px auto 0">Version 1.0.0 · ReelvynARC-Setup-1.0.0-win64.exe · 324 MB</p>
+
+          <ol class="install-steps">
+            <li>Click <strong>Download for Windows</strong> to get the installer (.exe).</li>
+            <li>Run the installer. If Windows SmartScreen appears, choose <em>More info → Run anyway</em>.</li>
+            <li>Follow the setup steps. The Visual C++ runtime and WebView2 are installed automatically if your PC needs them.</li>
+            <li>Open Reelvyn ARC from the Start Menu or desktop shortcut and add your first video.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOCIAL ================= -->
+    <section class="section" id="community" aria-labelledby="community-title" style="padding-top:20px">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom:36px">
+          <span class="kicker">Community</span>
+          <h2 id="community-title">Follow Reelvyn ARC</h2>
+          <p>Get updates, tips and new releases.</p>
+        </div>
+        <!-- OWNER: add href="https://..." target="_blank" rel="noopener" and remove role="link" aria-disabled="true" data-placeholder="true" once official URLs exist -->
+        <div class="social-row reveal">
+          <a class="social facebook" role="link" aria-disabled="true" data-placeholder="true" aria-label="Reelvyn ARC on Facebook (link coming soon)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+          </a>
+          <a class="social youtube" role="link" aria-disabled="true" data-placeholder="true" aria-label="Reelvyn ARC on YouTube (link coming soon)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
+          </a>
+          <a class="social instagram" role="link" aria-disabled="true" data-placeholder="true" aria-label="Reelvyn ARC on Instagram (link coming soon)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.874 5.874 0 0 0-2.124 1.388 5.878 5.878 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076.008 8.354-.005 8.764.001 12.023c.007 3.259.021 3.667.083 4.947.061 1.277.264 2.149.563 2.911.308.789.72 1.457 1.388 2.123a5.872 5.872 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552 1.278.056 1.689.069 4.947.063 3.257-.007 3.668-.021 4.947-.082 1.28-.06 2.147-.265 2.91-.563a5.881 5.881 0 0 0 2.123-1.388 5.881 5.881 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912.056-1.28.07-1.69.063-4.948-.006-3.258-.02-3.667-.081-4.947-.06-1.28-.264-2.148-.564-2.911a5.892 5.892 0 0 0-1.387-2.123 5.857 5.857 0 0 0-2.128-1.38C19.074.322 18.202.12 16.924.066 15.647.009 15.236-.006 11.977 0 8.718.008 8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.736 3.736 0 0 1-1.382-.895 3.695 3.695 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228-.06-1.264-.072-1.644-.08-4.848-.006-3.204.006-3.583.061-4.848.05-1.169.246-1.805.408-2.228.216-.561.477-.96.895-1.382a3.705 3.705 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417 1.265-.06 1.644-.072 4.848-.08 3.203-.006 3.583.006 4.85.062 1.168.05 1.804.244 2.227.408.56.216.96.475 1.382.895.421.42.681.817.9 1.378.165.422.362 1.056.417 2.227.06 1.265.074 1.645.08 4.848.005 3.203-.006 3.583-.061 4.848-.051 1.17-.245 1.805-.408 2.23-.216.56-.477.96-.896 1.38a3.705 3.705 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418-1.266.06-1.645.072-4.85.079-3.204.007-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442 1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024 6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16 4 4 0 0 1 8 12.008"/></svg>
+          </a>
+        </div>
+        <p class="social-note" id="social-note">Official social channels are launching soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="Reelvyn ARC home">
+            <img src="assets/favicon-32.png" srcset="assets/favicon-32.png 1x, assets/icon-192.png 2x" width="34" height="34" alt="Reelvyn ARC RA logo" loading="lazy" />
+            <span>Reelvyn ARC</span>
+          </a>
+          <p class="motto">Create More. Edit Less. Go Viral.</p>
+          <p>Free AI video clipping and Shorts generator for Windows.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer navigation">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="#download">Download</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h3>Follow</h3>
+          <!-- OWNER: add href="https://..." target="_blank" rel="noopener" and remove role="link" aria-disabled="true" data-placeholder="true" once official URLs exist -->
+          <ul>
+            <li><a role="link" aria-disabled="true" data-placeholder="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</a></li>
+            <li><a role="link" aria-disabled="true" data-placeholder="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>YouTube</a></li>
+            <li><a role="link" aria-disabled="true" data-placeholder="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Reelvyn ARC. All rights reserved.</p>
+        <p>ReelvynARC.tech</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
