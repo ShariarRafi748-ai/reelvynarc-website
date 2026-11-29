@@ -115,13 +115,12 @@ Once you publish `ReelvynARC-Setup-1.0.0-win64.exe` as a release asset on GitHub
 
 ---
 
-## 5. Activating Social Media Links
+## 5. Social Media Links (Configured)
 
-Currently all 6 social placeholder links (3 in `#community` and 3 in `<footer>`) are non-clickable (`role="link" aria-disabled="true" data-placeholder="true"` with no `href`).
-
-When your official Facebook, YouTube, and Instagram pages are ready:
-1. In `index.html`, add `href="https://..." target="_blank" rel="noopener"` to each link and remove `role="link"`, `aria-disabled="true"`, and `data-placeholder="true"`.
-2. Update each `aria-label` in `#community` to remove `(link coming soon)`, and update or remove `<p class="social-note" id="social-note">Official social channels are launching soon.</p>`.
+The official social media links in `#community` and `<footer>` of `index.html` (and in `Organization.sameAs` JSON-LD) are configured and active in the order **YouTube → Facebook → Instagram**:
+- **YouTube:** `https://www.youtube.com/@ReelvynARC`
+- **Facebook:** `https://www.facebook.com/61596987598414/`
+- **Instagram:** `https://www.instagram.com/reelvynarc/`
 
 ---
 
