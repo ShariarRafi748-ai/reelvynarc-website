@@ -70,7 +70,15 @@
         "name": "Reelvyn ARC",
         "url": "https://reelvynarc.tech/",
         "inLanguage": "en",
-        "publisher": { "@id": "https://reelvynarc.tech/#organization" }
+        "publisher": { "@id": "https://reelvynarc.tech/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://reelvynarc.tech/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
       },
       {
         "@type": "SoftwareApplication",
@@ -148,6 +156,19 @@
         <span>Reelvyn ARC</span>
       </a>
       <nav aria-label="Main navigation">
+        <div class="site-search">
+          <button class="search-toggle" type="button" aria-controls="search-panel" aria-expanded="false" aria-label="Search the site">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+          <div class="search-panel" id="search-panel" hidden>
+            <form class="search-form" role="search" action="./" method="get">
+              <svg class="search-form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="search-input" id="site-search-input" type="search" name="q" placeholder="Search clipping, captions, download…" autocomplete="off" aria-label="Search Reelvyn ARC" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" />
+              <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+            </form>
+            <div class="search-results" id="search-results" role="listbox" aria-label="Search suggestions"></div>
+          </div>
+        </div>
         <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span></button>
         <ul class="nav-links" id="nav-links">
           <li><a href="#features">Features</a></li>
@@ -239,59 +260,41 @@
         </div>
 
         <div class="features-grid">
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
-            <h3>Free to Use</h3>
+          <article class="card reveal" id="feature-free">
             <p>Use Reelvyn ARC without a subscription. You don't need an account or a license key.</p>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3"/><path d="m16 7 3 3"/><path d="M3 3l18 18"/></svg></div>
-            <h3>No Mandatory API Key</h3>
+          <article class="card reveal" id="feature-no-api-key">
             <p>The built-in Local AI mode works out of the box, with no external API key to set up. You can optionally connect your own Google Gemini key for extra context-aware scoring.</p>
             <span class="tag optional">Gemini integration is optional</span>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
-            <h3>Local Processing</h3>
+          <article class="card reveal" id="feature-local">
             <p>Transcription, AI scoring, face detection and rendering run on your Windows computer. With local video files, it works fully offline.</p>
             <span class="tag">Offline with local files</span>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-5 3.6L16.5 20 12 16.6 7.5 20 9 13.6 4 10l6.1-1.2Z"/></svg></div>
-            <h3>AI-Powered Moment Detection</h3>
+          <article class="card reveal" id="feature-moment-detection">
             <p>Combines speech transcription, semantic context scoring, audio reaction analysis and visual/facecam analysis to rank potentially engaging moments.</p>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h8l-1 8 9-12h-8Z"/></svg></div>
-            <h3>Automatic Shorts Generation</h3>
+          <article class="card reveal" id="feature-auto-shorts">
             <p>Turns one long video into up to 25 Shorts per run, each 10–90 seconds long. Very long VODs are processed in resumable batches.</p>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4"/><path d="M13 15h4"/><path d="M7 11h10"/></svg></div>
-            <h3>Smart Captions</h3>
+          <article class="card reveal" id="feature-captions">
             <p>Burned-in captions with word-by-word highlighting, in several styles. An SRT subtitle file is saved with every clip. Captions are English only.</p>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-            <h3>Vertical Video Export</h3>
+          <article class="card reveal" id="feature-vertical">
             <p>Export 9:16 videos at 1080×1920 for YouTube Shorts, Instagram Reels and TikTok. 4:5, 1:1 and 16:9 are also available.</p>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></div>
-            <h3>Custom Editing</h3>
+          <article class="card reveal" id="feature-editing">
             <p>Choose from facecam layouts (split screen, floating picture-in-picture, fill or full gameplay). Add reaction zoom, your own logo watermark and a streamer credit badge, then preview before export.</p>
           </article>
 
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg></div>
-            <h3>Batch Export</h3>
+          <article class="card reveal" id="feature-batch">
             <p>Render several Shorts from one video in a single run. Save them one at a time or download them all as a ZIP with their SRT files.</p>
           </article>
         </div>
@@ -308,9 +311,7 @@
         </div>
 
         <ol class="steps">
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
-            <h3><small>01</small>Add Your Video</h3>
+          <li class="step reveal" id="step-add-video">
             <p>Paste a YouTube or Twitch VOD link, or pick a local video file (MP4, MKV, MOV, WEBM and more).</p>
           </li>
           <li class="step reveal">
@@ -318,9 +319,7 @@
             <h3><small>02</small>AI Analysis</h3>
             <p>Speech, audio reactions and visuals are analyzed to find interesting moments.</p>
           </li>
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></div>
-            <h3><small>03</small>Discover Moments</h3>
+          <li class="step reveal" id="step-discover">
             <p>Review ranked clip candidates with scores, categories and transcript snippets.</p>
           </li>
           <li class="step reveal">
@@ -328,9 +327,7 @@
             <h3><small>04</small>Customize</h3>
             <p>Pick a layout, captions, zoom and watermark, then preview your Shorts.</p>
           </li>
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">05</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div>
-            <h3><small>05</small>Export</h3>
+          <li class="step reveal" id="step-export">
             <p>Save your finished MP4 and SRT files to your computer, one by one or as a ZIP.</p>
           </li>
         </ol>
@@ -372,7 +369,7 @@
           </article>
         </div>
 
-        <div class="card requirements reveal">
+        <div class="card requirements reveal" id="system-requirements">
           <h3>System requirements</h3>
           <table class="req-table">
             <tbody>
