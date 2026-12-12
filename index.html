@@ -1,475 +1,1488 @@
-<!DOCTYPE html>
-<html lang="en" class="no-js">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Maker</title>
-  <meta name="description" content="Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC." />
-  <link rel="canonical" href="https://reelvynarc.tech/" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#07050e" />
-  <meta name="color-scheme" content="dark" />
-  <meta name="application-name" content="Reelvyn ARC" />
-  <!-- OWNER: paste your Google Search Console verification tag here if you choose the "HTML tag" method -->
-  <!-- <meta name="google-site-verification" content="YOUR_CODE_HERE" /> -->
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Reelvyn ARC" />
-  <meta property="og:url" content="https://reelvynarc.tech/" />
-  <meta property="og:title" content="Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Maker" />
-  <meta property="og:description" content="Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC." />
-  <meta property="og:image" content="https://reelvynarc.tech/assets/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Reelvyn ARC RA logo with the text: Turn long videos into Shorts on your local computer." />
-  <meta property="og:locale" content="en_US" />
-
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Maker" />
-  <meta name="twitter:description" content="Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC." />
-  <meta name="twitter:image" content="https://reelvynarc.tech/assets/og-image.png" />
-  <meta name="twitter:image:alt" content="Reelvyn ARC RA logo with the text: Turn long videos into Shorts on your local computer." />
-
-  <!-- Icons -->
-  <link rel="icon" href="favicon.ico" sizes="32x32" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-
-  <link rel="preload" as="image" href="assets/ra-logo-256.png" imagesrcset="assets/ra-logo-256.png 1x, assets/ra-logo-512.png 2x" />
-  <link rel="stylesheet" href="styles.css" />
-
-  <!-- Structured data (accurate facts only: no ratings, reviews or download counts) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://reelvynarc.tech/#organization",
-        "name": "Reelvyn ARC",
-        "url": "https://reelvynarc.tech/",
-        "sameAs": [
-          "https://www.youtube.com/@ReelvynARC",
-          "https://www.facebook.com/61596987598414/",
-          "https://www.instagram.com/reelvynarc/", "https://github.com/ShariarRafi748-ai/ReelvynARC"
-        ],
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://reelvynarc.tech/assets/ra-logo-512.png",
-          "width": 512,
-          "height": 512
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://reelvynarc.tech/#website",
-        "name": "Reelvyn ARC",
-        "url": "https://reelvynarc.tech/",
-        "inLanguage": "en",
-        "publisher": { "@id": "https://reelvynarc.tech/#organization" }
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://reelvynarc.tech/#software",
-        "name": "Reelvyn ARC",
-        "alternateName": "Reelvyn ARC – Local Highlight Shorts Studio",
-        "description": "Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC.",
-        "applicationCategory": "MultimediaApplication",
-        "applicationSubCategory": "Video editing software",
-        "operatingSystem": "Windows 10 (64-bit, version 1903 or later), Windows 11 (64-bit)",
-        "softwareVersion": "1.1.0",
-        "fileSize": "324 MB",
-        "memoryRequirements": "8 GB RAM minimum, 16 GB recommended",
-        "storageRequirements": "About 800 MB for installation plus about 2 GB working space",
-        "image": "https://reelvynarc.tech/assets/ra-logo-512.png",
-        "url": "https://reelvynarc.tech/",
-        "publisher": { "@id": "https://reelvynarc.tech/#organization" },
-        "isAccessibleForFree": true,
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "featureList": [
-          "Highlight detection on your local computer using speech transcription, semantic scoring, audio reaction and visual analysis",
-          "Automatic Shorts generation from long videos",
-          "Burned-in word-highlight captions and SRT subtitle files (English)",
-          "9:16 vertical export at 1080x1920",
-          "Facecam layouts, reaction zoom and custom logo watermark",
-          "Export multiple Shorts from one video and download them as a ZIP",
-          "Built-in local mode with no API key required",
-          "Optional Google Gemini API integration"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://reelvynarc.tech/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is Reelvyn ARC free?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Reelvyn ARC is free to use. It has no account, subscription or license key." }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need an API key to use Reelvyn ARC?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. Reelvyn ARC uses its built-in local mode by default, which needs no API key. You can optionally add your own Google Gemini API key for additional context-aware scoring." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Reelvyn ARC work offline?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, when you process local video files in local mode. Processing YouTube or Twitch URLs, the optional Gemini mode and the optional base.en speech model download need an internet connection." }
-          },
-          {
-            "@type": "Question",
-            "name": "Which video sources are supported?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Public YouTube videos, Twitch VODs and local video files such as MP4, MKV, MOV, WEBM, M4V and AVI." }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the system requirements?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Windows 10 (64-bit, version 1903 or later) or Windows 11 (64-bit), a 64-bit CPU with AVX2, 8 GB RAM (16 GB recommended) and about 800 MB of disk space plus working space for clips." }
-          }
-        ]
-      }
-    ]
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC." />
+<link rel="canonical" href="https://reelvynarc.tech/" />
+<link rel="icon" href="/favicon.ico" />
+<title>Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Maker</title>
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Reelvyn ARC" />
+<meta property="og:title" content="Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Maker" />
+<meta property="og:description" content="Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC." />
+<meta property="og:url" content="https://reelvynarc.tech/" />
+<meta property="og:image" content="https://reelvynarc.tech/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Reelvyn ARC – Free AI Video Clipping &amp; YouTube Shorts Maker" />
+<meta name="twitter:description" content="Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC." />
+<meta name="twitter:image" content="https://reelvynarc.tech/assets/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Reelvyn ARC",
+  "operatingSystem": "Windows",
+  "applicationCategory": "MultimediaApplication",
+  "softwareVersion": "1.1.0",
+  "url": "https://reelvynarc.tech/",
+  "downloadUrl": "https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
   }
-  </script>
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#070510;
+    --bg2:#0d0721;
+    --ink:#f5f3ff;
+    --muted:#bdb6dd;
+    --faint:#8f87b8;
+    --violet:#8b5cf6;
+    --violet-2:#a78bfa;
+    --cyan:#22d3ee;
+    --glass:rgba(24,16,52,.55);
+    --glass-2:rgba(255,255,255,.045);
+    --line:rgba(167,139,250,.20);
+    --line-soft:rgba(167,139,250,.12);
+    --radius:20px;
+    --nav-h:68px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; overflow-x:clip}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 700px at 85% -10%, rgba(124,58,237,.28), transparent 60%),
+      radial-gradient(900px 650px at -10% 30%, rgba(34,211,238,.12), transparent 60%),
+      radial-gradient(1000px 800px at 50% 110%, rgba(124,58,237,.18), transparent 60%),
+      linear-gradient(180deg, var(--bg2), var(--bg) 40%);
+    color:var(--ink);
+    font-family:"Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    overflow-x:clip;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  h1,h2,h3{font-family:"Sora", system-ui, sans-serif; line-height:1.12; margin:0; letter-spacing:-.01em}
+  p{margin:0}
+  a{color:inherit}
+  img{max-width:100%; display:block}
+  ::selection{background:rgba(139,92,246,.55)}
+
+  /* ---------- 3D canvas + atmosphere ---------- */
+  #scene{position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden}
+  #scene canvas{display:block; max-width:100%}
+  .orb-clip{position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0}
+  .vignette{position:fixed; inset:0; z-index:0; pointer-events:none;
+    background:radial-gradient(120% 90% at 50% 0%, transparent 55%, rgba(4,2,12,.55) 100%)}
+  .orb{position:absolute; border-radius:50%; filter:blur(70px); pointer-events:none; z-index:0}
+  .wrap{position:relative; z-index:1; max-width:1180px; margin:0 auto; padding:0 22px}
+  section{position:relative; scroll-margin-top:calc(var(--nav-h) + 18px)}
+
+  /* ---------- Nav ---------- */
+  header.nav{
+    position:fixed; top:0; left:0; right:0; z-index:50; height:var(--nav-h);
+    background:rgba(9,5,24,.55); backdrop-filter:blur(16px) saturate(140%);
+    -webkit-backdrop-filter:blur(16px) saturate(140%);
+    border-bottom:1px solid var(--line-soft);
+    transition:background .3s ease, box-shadow .3s ease;
+  }
+  header.nav.scrolled{background:rgba(9,5,24,.85); box-shadow:0 12px 40px rgba(0,0,0,.45)}
+  .nav-inner{max-width:1180px; margin:0 auto; padding:0 22px; height:100%;
+    display:flex; align-items:center; gap:28px}
+  .brand{display:flex; align-items:center; gap:11px; text-decoration:none; min-height:44px}
+  .brand img{width:38px; height:38px; border-radius:10px;
+    box-shadow:0 0 0 1px var(--line), 0 6px 22px rgba(124,58,237,.45)}
+  .brand span{font-family:"Sora",sans-serif; font-weight:700; font-size:19px; letter-spacing:.01em}
+  .brand span em{font-style:normal; color:var(--violet-2)}
+  nav.links{display:flex; gap:4px; margin-left:auto}
+  nav.links a{text-decoration:none; color:var(--muted); font-weight:500; font-size:15.5px;
+    padding:10px 14px; border-radius:10px; min-height:44px; display:inline-flex; align-items:center;
+    transition:color .2s, background .2s}
+  nav.links a:hover{color:var(--ink); background:rgba(167,139,250,.10)}
+
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px;
+    text-decoration:none; font-weight:600; font-size:16px; border-radius:14px;
+    padding:13px 24px; min-height:50px; border:1px solid transparent; cursor:pointer;
+    transition:transform .2s ease, box-shadow .25s ease, background .25s ease, border-color .25s}
+  .btn svg{width:19px; height:19px; flex:none}
+  .btn-primary{color:#fff;
+    background:linear-gradient(120deg,#7c3aed, #9333ea 45%, #0891b2 130%);
+    box-shadow:0 10px 34px rgba(124,58,237,.45), inset 0 1px 0 rgba(255,255,255,.25)}
+  .btn-primary:hover{transform:translateY(-2px);
+    box-shadow:0 16px 44px rgba(124,58,237,.60), 0 0 0 1px rgba(167,139,250,.35), inset 0 1px 0 rgba(255,255,255,.3)}
+  .btn-ghost{color:var(--ink); background:var(--glass-2); border-color:var(--line);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px)}
+  .btn-ghost:hover{transform:translateY(-2px); border-color:rgba(34,211,238,.55);
+    box-shadow:0 12px 32px rgba(34,211,238,.16)}
+  .btn-nav{padding:10px 20px; min-height:44px; font-size:15.5px; border-radius:12px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:calc(var(--nav-h) + 64px) 0 96px; min-height:100svh; display:flex; align-items:center}
+  .hero-grid{display:grid; grid-template-columns:1.12fr .88fr; gap:56px; align-items:center; width:100%}
+  .eyebrow{color:var(--cyan); font-weight:600; font-size:15px; letter-spacing:.02em; margin-bottom:16px}
+  .hero h1{font-size:clamp(40px, 5.6vw, 66px); font-weight:800}
+  .hero h1 .grad{background:linear-gradient(95deg,#c4b5fd, #8b5cf6 40%, #22d3ee 95%);
+    -webkit-background-clip:text; background-clip:text; color:transparent}
+  .hero .lede{color:var(--muted); font-size:clamp(17px,2vw,19.5px); margin-top:22px; max-width:34em}
+  .badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; list-style:none; padding:0}
+  .badges li{display:inline-flex; align-items:center; gap:8px; font-size:14.5px; font-weight:600;
+    color:#e9e4ff; background:var(--glass); border:1px solid var(--line);
+    padding:9px 16px; border-radius:999px; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px)}
+  .badges svg{width:16px; height:16px; color:var(--cyan); flex:none}
+  .hero-cta{display:flex; flex-wrap:wrap; gap:14px; margin-top:34px}
+  .hero-meta{margin-top:20px; color:var(--faint); font-size:14.5px}
+  .hero-meta b{color:var(--muted); font-weight:600}
+
+  /* ---------- Phone mockup ---------- */
+  .phone-stage{position:relative; display:flex; justify-content:center; perspective:1200px}
+  .phone-glow{position:absolute; width:340px; height:340px; border-radius:50%; top:50%; left:50%;
+    transform:translate(-50%,-50%); background:radial-gradient(circle, rgba(139,92,246,.5), rgba(34,211,238,.14) 55%, transparent 72%);
+    filter:blur(38px); pointer-events:none}
+  .phone{position:relative; width:min(300px, 76vw); aspect-ratio:9/18.6; border-radius:42px;
+    background:#0a0618; border:1px solid rgba(196,181,253,.45);
+    box-shadow:0 40px 90px rgba(0,0,0,.65), 0 0 0 8px rgba(20,12,44,.85),
+      0 0 70px rgba(124,58,237,.45), inset 0 0 0 2px rgba(255,255,255,.06);
+    transform:rotateY(-14deg) rotateX(4deg);
+    transform-style:preserve-3d;
+    animation:floaty 6.5s ease-in-out infinite;
+    overflow:hidden}
+  @keyframes floaty{0%,100%{transform:rotateY(-14deg) rotateX(4deg) translateY(0)}
+    50%{transform:rotateY(-10deg) rotateX(2deg) translateY(-14px)}}
+  .phone-screen{position:absolute; inset:0;
+    background:
+      radial-gradient(120% 60% at 80% 0%, rgba(34,211,238,.35), transparent 55%),
+      radial-gradient(130% 70% at 10% 90%, rgba(219,39,119,.30), transparent 55%),
+      linear-gradient(165deg,#2b1065 0%, #4c1d95 42%, #0e7490 115%)}
+  .phone-notch{position:absolute; top:10px; left:50%; transform:translateX(-50%);
+    width:92px; height:24px; border-radius:999px; background:rgba(5,3,14,.92); z-index:5}
+  .phone-watermark{position:absolute; top:44px; left:14px; z-index:4; display:flex; align-items:center; gap:7px;
+    font-size:11.5px; font-weight:700; letter-spacing:.04em; color:rgba(255,255,255,.92);
+    text-shadow:0 2px 10px rgba(0,0,0,.5)}
+  .phone-watermark img{width:22px; height:22px; border-radius:6px}
+  .phone-play{position:absolute; top:38%; left:50%; transform:translate(-50%,-50%); z-index:3;
+    width:66px; height:66px; border-radius:50%; display:grid; place-items:center;
+    background:rgba(10,6,26,.45); border:1px solid rgba(255,255,255,.4);
+    backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+    box-shadow:0 0 44px rgba(139,92,246,.65)}
+  .phone-play svg{width:26px; height:26px; color:#fff; margin-left:4px}
+  .phone-score{position:absolute; top:44px; right:12px; z-index:4; text-align:center;
+    background:rgba(10,6,26,.55); border:1px solid rgba(34,211,238,.55); border-radius:12px;
+    padding:6px 10px; backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px)}
+  .phone-score b{display:block; font-family:"Sora",sans-serif; font-size:17px; line-height:1; color:#67e8f9}
+  .phone-score span{font-size:9px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.75)}
+  .phone-captions{position:absolute; left:16px; right:64px; bottom:118px; z-index:4;
+    font-family:"Sora",sans-serif; font-weight:800; font-size:21px; line-height:1.3;
+    text-transform:uppercase; letter-spacing:.01em; text-shadow:0 3px 14px rgba(0,0,0,.65)}
+  .phone-captions .w{opacity:.55; transition:opacity .25s, color .25s}
+  .phone-captions .w.on{opacity:1; color:#fde047}
+  .phone-rail{position:absolute; right:12px; bottom:104px; z-index:4; display:flex; flex-direction:column; gap:18px; align-items:center}
+  .phone-rail figure{margin:0; text-align:center; color:#fff}
+  .phone-rail svg{width:27px; height:27px; filter:drop-shadow(0 3px 8px rgba(0,0,0,.55))}
+  .phone-rail figcaption{font-size:10.5px; font-weight:600; margin-top:2px; text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  .phone-bottom{position:absolute; left:16px; right:64px; bottom:34px; z-index:4}
+  .phone-bottom b{display:block; font-size:14.5px; text-shadow:0 2px 10px rgba(0,0,0,.6)}
+  .phone-bottom span{font-size:12.5px; color:rgba(255,255,255,.82)}
+  .phone-progress{position:absolute; left:0; right:0; bottom:0; height:4px; z-index:6; background:rgba(255,255,255,.22)}
+  .phone-progress i{display:block; height:100%; width:0;
+    background:linear-gradient(90deg,#8b5cf6,#22d3ee); animation:playhead 39s linear infinite}
+  @keyframes playhead{from{width:0}to{width:100%}}
+  .phone-time{position:absolute; right:14px; bottom:14px; z-index:4; font-size:11.5px; font-weight:600;
+    color:rgba(255,255,255,.9); text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  .chip-float{position:absolute; z-index:6; display:flex; align-items:center; gap:9px;
+    background:rgba(16,9,38,.78); border:1px solid var(--line); border-radius:14px;
+    padding:10px 14px; font-size:13.5px; font-weight:600; color:#ece7ff;
+    backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+    box-shadow:0 18px 44px rgba(0,0,0,.5)}
+  .chip-float svg{width:18px; height:18px; color:var(--cyan); flex:none}
+  .chip-a{top:16%; left:-13%; animation:floaty2 7s ease-in-out infinite}
+  .chip-b{bottom:11%; right:-3%; animation:floaty2 8s ease-in-out infinite reverse}
+  @keyframes floaty2{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+
+  /* ---------- Sections shared ---------- */
+  .section{padding:104px 0 8px}
+  .kicker{display:inline-flex; align-items:center; gap:9px; color:var(--cyan);
+    font-weight:700; font-size:14px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:16px}
+  .kicker::before{content:""; width:26px; height:2px; border-radius:2px;
+    background:linear-gradient(90deg,var(--violet),var(--cyan))}
+  .section h2{font-size:clamp(30px,4.2vw,44px); font-weight:700; max-width:20em}
+  .section .sub{color:var(--muted); font-size:18px; margin-top:16px; max-width:44em}
+  /* Scroll reveal via view timeline; content is visible by default if unsupported */
+  @supports (animation-timeline: view()){
+    .reveal{animation:reveal-rise .8s cubic-bezier(.2,.7,.2,1) both;
+      animation-timeline:view(); animation-range:entry 0% entry 45%}
+    .reveal.d1{animation-range:entry 4% entry 50%}
+    .reveal.d2{animation-range:entry 8% entry 55%}
+    .reveal.d3{animation-range:entry 12% entry 60%}
+    @keyframes reveal-rise{from{transform:translateY(26px)} to{transform:none}}
+  }
+
+  /* ---------- Features ---------- */
+  .card{position:relative; border-radius:var(--radius); padding:28px 26px 26px;
+    background:linear-gradient(160deg, rgba(255,255,255,.065), rgba(255,255,255,.02) 55%), var(--glass);
+    border:1px solid var(--line-soft);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    transform-style:preserve-3d; will-change:transform;
+    transition:border-color .3s, box-shadow .35s}
+  .card::after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
+    background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%), rgba(167,139,250,.16), transparent 55%);
+    opacity:0; transition:opacity .35s}
+  .card:hover{border-color:rgba(167,139,250,.5);
+    box-shadow:0 26px 60px rgba(0,0,0,.5), 0 0 44px rgba(124,58,237,.22)}
+  .card:hover::after{opacity:1}
+  .card .icon{width:52px; height:52px; border-radius:15px; display:grid; place-items:center; margin-bottom:18px;
+    background:linear-gradient(145deg, rgba(124,58,237,.4), rgba(34,211,238,.18));
+    border:1px solid rgba(167,139,250,.45);
+    box-shadow:0 10px 26px rgba(124,58,237,.35), inset 0 1px 0 rgba(255,255,255,.25);
+    transform:translateZ(34px)}
+  .card .icon svg{width:25px; height:25px; color:#ddd3ff}
+  .card h3{font-size:19.5px; font-weight:700; margin-bottom:9px; transform:translateZ(24px)}
+  .card p{color:var(--muted); font-size:15.5px; transform:translateZ(16px)}
+  .card .tag{display:inline-block; margin-top:15px; font-size:12.5px; font-weight:700;
+    letter-spacing:.05em; text-transform:uppercase; color:#67e8f9;
+    background:rgba(34,211,238,.10); border:1px solid rgba(34,211,238,.35);
+    padding:5px 11px; border-radius:999px; transform:translateZ(20px)}
+
+  /* ---------- 360 feature ring ---------- */
+  .ring-carousel{margin-top:52px}
+  .ring-stage{position:relative; height:404px; perspective:1250px; border-radius:26px;
+    cursor:grab; touch-action:pan-y; outline:none; overflow:hidden}
+  .ring-stage::before{content:""; position:absolute; left:50%; top:52%; width:min(760px,92%);
+    height:330px; transform:translate(-50%,-50%); border-radius:50%; pointer-events:none;
+    background:radial-gradient(ellipse at center, rgba(124,58,237,.30), rgba(34,211,238,.10) 55%, transparent 72%);
+    filter:blur(10px)}
+  .ring-stage:focus-visible{box-shadow:0 0 0 2px var(--cyan)}
+  .ring-stage.dragging{cursor:grabbing}
+  .ring{position:absolute; inset:0; transform-style:preserve-3d}
+  .ring-card{position:absolute; left:50%; top:50%; width:min(362px,72vw); height:344px;
+    display:flex; flex-direction:column; user-select:none; -webkit-user-select:none;
+    will-change:transform,opacity; transform:translate(-50%,-50%)}
+  .ring-card .tag{margin-top:auto; align-self:flex-start}
+  .ring-card.is-front{border-color:rgba(167,139,250,.65);
+    box-shadow:0 30px 70px rgba(0,0,0,.55), 0 0 54px rgba(124,58,237,.35)}
+  .ring-controls{display:flex; align-items:center; justify-content:center; gap:12px; margin-top:10px}
+  .ring-btn{width:46px; height:46px; border-radius:50%; display:grid; place-items:center;
+    background:var(--glass); border:1px solid var(--line); color:var(--ink); cursor:pointer;
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    transition:border-color .25s, transform .2s, box-shadow .25s}
+  .ring-btn:hover{border-color:rgba(34,211,238,.6); transform:translateY(-1px);
+    box-shadow:0 10px 28px rgba(34,211,238,.18)}
+  .ring-btn svg{width:20px; height:20px}
+  .ring-dots{display:flex; align-items:center}
+  .ring-dot{width:40px; height:44px; border:0; background:transparent; cursor:pointer;
+    display:grid; place-items:center; padding:0}
+  .ring-dot::after{content:""; width:9px; height:9px; border-radius:999px;
+    background:rgba(167,139,250,.38); transition:width .3s ease, background .3s ease}
+  .ring-dot.is-active::after{width:30px; background:linear-gradient(90deg,var(--violet),var(--cyan))}
+
+  /* ---------- How it works: connected 3D journey ---------- */
+  .steps{display:grid; grid-template-columns:repeat(5,1fr); gap:18px; margin-top:76px;
+    position:relative; perspective:1100px}
+  /* progress track + animated fill running through the numbered nodes */
+  .journey-track{position:absolute; top:-1px; left:10%; right:10%; height:3px; border-radius:999px;
+    background:rgba(167,139,250,.16); z-index:0}
+  .journey-fill{position:absolute; inset:0; border-radius:999px; transform-origin:left center;
+    background:linear-gradient(90deg,#8b5cf6,#6366f1 45%,#22d3ee);
+    box-shadow:0 0 14px rgba(139,92,246,.75), 0 0 30px rgba(34,211,238,.45)}
+  .journey-pulse{position:absolute; top:50%; left:0; width:11px; height:11px; border-radius:50%;
+    transform:translate(-50%,-50%); background:#fff; z-index:1; pointer-events:none;
+    box-shadow:0 0 0 4px rgba(167,139,250,.30), 0 0 18px 5px rgba(139,92,246,.85), 0 0 34px 10px rgba(34,211,238,.45)}
+  .step{position:relative; z-index:1}
+  .step-card{position:relative; height:100%; text-align:center; border-radius:var(--radius);
+    padding:52px 20px 26px;
+    background:linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02) 55%), var(--glass);
+    border:1px solid var(--line-soft);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    transform-style:preserve-3d; will-change:transform;
+    transition:transform .28s ease, border-color .3s, box-shadow .35s}
+  .step-card::after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
+    background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%), rgba(167,139,250,.18), transparent 55%);
+    opacity:0; transition:opacity .35s}
+  .step-card:hover{border-color:rgba(167,139,250,.55);
+    box-shadow:0 28px 62px rgba(0,0,0,.52), 0 0 46px rgba(124,58,237,.26)}
+  .step-card:hover::after{opacity:1}
+  .step .node{position:absolute; top:-33px; left:50%; transform:translateX(-50%); z-index:2;
+    width:66px; height:66px; border-radius:50%;
+    display:grid; place-items:center; font-family:"Sora",sans-serif; font-weight:800; font-size:19px; color:#fff;
+    background:radial-gradient(circle at 32% 28%, #a78bfa, #6d28d9 62%, #3b1478);
+    border:1px solid rgba(196,181,253,.65);
+    box-shadow:0 14px 36px rgba(109,40,217,.55), 0 0 34px rgba(139,92,246,.45),
+      inset 0 2px 6px rgba(255,255,255,.35), 0 0 0 7px rgba(13,7,33,.72)}
+  .step:nth-child(3) .node{background:radial-gradient(circle at 32% 28%, #93a5fd, #4f46e5 62%, #27206e);
+    border-color:rgba(165,180,252,.65);
+    box-shadow:0 14px 36px rgba(79,70,229,.55), 0 0 34px rgba(99,102,241,.45),
+      inset 0 2px 6px rgba(255,255,255,.35), 0 0 0 7px rgba(13,7,33,.72)}
+  .step:nth-child(4) .node{background:radial-gradient(circle at 32% 28%, #7dd3fc, #0284c7 62%, #0c3a5c);
+    border-color:rgba(125,211,252,.65);
+    box-shadow:0 14px 36px rgba(2,132,199,.52), 0 0 34px rgba(56,189,248,.42),
+      inset 0 2px 6px rgba(255,255,255,.35), 0 0 0 7px rgba(13,7,33,.72)}
+  .step:nth-child(5) .node{background:radial-gradient(circle at 32% 28%, #38bdf8, #0369a1 62%, #082f49);
+    border-color:rgba(56,189,248,.65);
+    box-shadow:0 14px 36px rgba(3,105,161,.52), 0 0 34px rgba(56,189,248,.42),
+      inset 0 2px 6px rgba(255,255,255,.35), 0 0 0 7px rgba(13,7,33,.72)}
+  .step:nth-child(6) .node{background:radial-gradient(circle at 32% 28%, #67e8f9, #0891b2 62%, #164e63);
+    border-color:rgba(103,232,249,.65);
+    box-shadow:0 14px 36px rgba(8,145,178,.52), 0 0 34px rgba(34,211,238,.42),
+      inset 0 2px 6px rgba(255,255,255,.35), 0 0 0 7px rgba(13,7,33,.72)}
+  .step .step-icon{width:46px; height:46px; margin:0 auto 16px; border-radius:14px; display:grid; place-items:center;
+    background:linear-gradient(145deg, rgba(124,58,237,.38), rgba(34,211,238,.16));
+    border:1px solid rgba(167,139,250,.45);
+    box-shadow:0 10px 24px rgba(124,58,237,.32), inset 0 1px 0 rgba(255,255,255,.25);
+    transform:translateZ(30px)}
+  .step .step-icon svg{width:22px; height:22px; color:#e2d9ff}
+  .step h3{font-size:18px; font-weight:700; margin-bottom:8px; transform:translateZ(22px)}
+  .step p{color:var(--muted); font-size:15px; transform:translateZ(14px)}
+  /* Scroll-driven journey: the line fills, a pulse travels it and each
+     node lights up as the section moves through the viewport.
+     Without support the line simply shows complete. */
+  @supports (animation-timeline: view()){
+    .steps{view-timeline-name:--journey; view-timeline-axis:block}
+    .journey-fill{animation:journey-fill-x linear both; animation-timeline:--journey;
+      animation-range:entry 5% cover 42%}
+    .journey-pulse{animation:journey-pulse-x linear both; animation-timeline:--journey;
+      animation-range:entry 5% cover 42%}
+    @keyframes journey-fill-x{from{transform:scaleX(0)} to{transform:scaleX(1)}}
+    @keyframes journey-pulse-x{from{left:0; opacity:0} 6%{opacity:1} 94%{opacity:1} to{left:100%; opacity:0}}
+    .step .node{animation:node-light linear both; animation-timeline:--journey}
+    .step:nth-child(2) .node{animation-range:entry 5% entry 32%}
+    .step:nth-child(3) .node{animation-range:entry 22% entry 55%}
+    .step:nth-child(4) .node{animation-range:entry 42% entry 78%}
+    .step:nth-child(5) .node{animation-range:entry 62% entry 98%}
+    .step:nth-child(6) .node{animation-range:cover 2% cover 30%}
+    @keyframes node-light{from{filter:saturate(.35) brightness(.72)} to{filter:none}}
+    /* staggered card reveal, one after another along the journey */
+    .steps .step.reveal{animation-range:entry 2% entry 42%}
+    .steps .step:nth-child(3).reveal{animation-range:entry 8% entry 48%}
+    .steps .step:nth-child(4).reveal{animation-range:entry 14% entry 54%}
+    .steps .step:nth-child(5).reveal{animation-range:entry 20% entry 60%}
+    .steps .step:nth-child(6).reveal{animation-range:entry 26% entry 66%}
+  }
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid; grid-template-columns:.92fr 1.08fr; gap:56px; margin-top:8px; align-items:start}
+  .about-sticky{position:sticky; top:calc(var(--nav-h) + 34px)}
+  .about-sticky .logo-big{width:92px; height:92px; border-radius:24px; margin-bottom:26px;
+    box-shadow:0 24px 60px rgba(124,58,237,.5), 0 0 0 1px var(--line)}
+  .qa-stack{display:flex; flex-direction:column; gap:16px}
+  details.qa{border-radius:var(--radius); border:1px solid var(--line-soft);
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018) 55%), var(--glass);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    overflow:hidden; transition:border-color .3s}
+  details.qa[open]{border-color:rgba(167,139,250,.45)}
+  details.qa summary{list-style:none; cursor:pointer; min-height:56px;
+    display:flex; align-items:center; gap:14px; padding:19px 24px;
+    font-family:"Sora",sans-serif; font-weight:700; font-size:17.5px}
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary .chev{margin-left:auto; flex:none; width:30px; height:30px; border-radius:50%;
+    display:grid; place-items:center; border:1px solid var(--line); color:var(--violet-2);
+    transition:transform .35s ease, background .3s}
+  details.qa summary .chev svg{width:15px; height:15px}
+  details.qa[open] summary .chev{transform:rotate(180deg); background:rgba(124,58,237,.25)}
+  details.qa .qa-body{padding:0 24px 23px; color:var(--muted); font-size:16px}
+  details.qa .qa-body p + p{margin-top:12px}
+  details.qa .qa-body b{color:var(--ink)}
+
+  /* ---------- Requirements ---------- */
+  .req-panel{margin-top:48px; border-radius:24px; border:1px solid var(--line-soft);
+    background:linear-gradient(160deg, rgba(255,255,255,.055), rgba(255,255,255,.018) 55%), var(--glass);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); overflow:hidden}
+  .req-row{display:grid; grid-template-columns:240px 1fr; gap:20px; padding:20px 28px; align-items:baseline}
+  .req-row + .req-row{border-top:1px solid var(--line-soft)}
+  .req-row dt{font-family:"Sora",sans-serif; font-weight:700; font-size:16px; color:#d8cfff}
+  .req-row dd{margin:0; color:var(--muted); font-size:16px}
+
+  /* ---------- Download ---------- */
+  .download-panel{position:relative; margin-top:52px; border-radius:30px; overflow:hidden;
+    border:1px solid rgba(167,139,250,.4); padding:clamp(34px,5.5vw,60px);
+    background:
+      radial-gradient(700px 420px at 88% -20%, rgba(34,211,238,.22), transparent 60%),
+      radial-gradient(800px 520px at 0% 120%, rgba(124,58,237,.42), transparent 60%),
+      linear-gradient(155deg, rgba(38,20,84,.88), rgba(13,7,33,.92));
+    box-shadow:0 40px 100px rgba(0,0,0,.55), 0 0 80px rgba(124,58,237,.25)}
+  .download-panel .logo-big{width:78px; height:78px; border-radius:20px; margin-bottom:24px;
+    box-shadow:0 20px 50px rgba(0,0,0,.5), 0 0 0 1px rgba(196,181,253,.4)}
+  .download-panel h2{max-width:22em}
+  .download-panel .sub{margin-top:14px}
+  .download-cta{display:flex; flex-wrap:wrap; gap:14px; margin-top:32px}
+  .version-line{margin-top:20px; color:var(--faint); font-size:14.5px; font-weight:500}
+  .install-steps{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:42px;
+    list-style:none; padding:0; counter-reset:install}
+  .install-steps li{position:relative; border-radius:16px; padding:20px 18px 18px;
+    background:rgba(255,255,255,.045); border:1px solid var(--line-soft); color:var(--muted); font-size:15px}
+  .install-steps li::before{counter-increment:install; content:counter(install);
+    display:grid; place-items:center; width:30px; height:30px; border-radius:50%; margin-bottom:12px;
+    font-family:"Sora",sans-serif; font-weight:800; font-size:14px; color:#fff;
+    background:linear-gradient(145deg,#8b5cf6,#0891b2);
+    box-shadow:0 8px 20px rgba(124,58,237,.5)}
+  .install-steps b{color:var(--ink)}
+  .install-steps em{color:#d8cfff; font-style:normal; font-weight:600}
+
+  /* ---------- Footer ---------- */
+  footer{position:relative; z-index:1; margin-top:120px; border-top:1px solid var(--line-soft);
+    background:rgba(7,4,18,.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px)}
+  .footer-inner{max-width:1180px; margin:0 auto; padding:52px 22px 44px;
+    display:flex; flex-wrap:wrap; gap:34px; align-items:flex-start; justify-content:space-between}
+  .footer-brand{max-width:26em}
+  .footer-brand p{color:var(--faint); font-size:15px; margin-top:14px}
+  .footer-links{display:flex; gap:8px; flex-wrap:wrap}
+  .footer-links a{color:var(--muted); text-decoration:none; font-weight:500; font-size:15.5px;
+    padding:10px 14px; border-radius:10px; min-height:44px; display:inline-flex; align-items:center;
+    transition:color .2s, background .2s}
+  .footer-links a:hover{color:var(--ink); background:rgba(167,139,250,.10)}
+  .footer-base{max-width:1180px; margin:0 auto; padding:0 22px 34px; color:var(--faint); font-size:14px}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1020px){
+    /* journey becomes a vertical timeline, glowing line down the side */
+    .steps{grid-template-columns:1fr; gap:22px; margin-top:52px; padding-left:78px;
+      max-width:700px}
+    .journey-track{top:34px; bottom:34px; left:32px; right:auto; width:3px; height:auto}
+    .journey-fill{transform-origin:center top;
+      background:linear-gradient(180deg,#8b5cf6,#6366f1 45%,#22d3ee)}
+    .journey-pulse{top:0; left:50%}
+    .step-card{text-align:left; padding:24px 24px 24px 26px}
+    .step .node{top:22px; left:-78px; transform:none; width:62px; height:62px; font-size:18px}
+    .step .step-icon{margin:0 0 14px}
+    .install-steps{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:1020px){
+    @supports (animation-timeline: view()){
+      .journey-fill{animation-name:journey-fill-y; animation-range:entry 2% cover 55%}
+      .journey-pulse{animation-name:journey-pulse-y; animation-range:entry 2% cover 55%}
+      @keyframes journey-fill-y{from{transform:scaleY(0)} to{transform:scaleY(1)}}
+      @keyframes journey-pulse-y{from{top:0; opacity:0} 6%{opacity:1} 94%{opacity:1} to{top:100%; opacity:0}}
+    }
+  }
+  @media (max-width:860px){
+    nav.links{display:none}
+    .btn-nav{margin-left:auto}
+    .hero{padding-top:calc(var(--nav-h) + 44px); padding-bottom:76px; min-height:0}
+    .hero-grid{grid-template-columns:1fr; gap:64px}
+    .hero .lede{max-width:none}
+    .chip-a{left:0}
+    .chip-b{right:0}
+    .about-grid{grid-template-columns:1fr; gap:40px}
+    .about-sticky{position:static}
+    .section{padding-top:80px}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    .ring-stage{height:452px}
+    .ring-card{width:min(300px,70vw); height:392px; padding:24px 22px 22px}
+    .ring-controls{gap:6px}
+    .ring-dot{width:24px}
+    .ring-dot.is-active::after{width:18px}
+    .steps{padding-left:68px; gap:18px}
+    .journey-track{left:27px; top:30px; bottom:30px}
+    .step-card{padding:20px 20px 20px 22px}
+    .step .node{left:-68px; top:18px; width:54px; height:54px; font-size:16px}
+    .req-row{grid-template-columns:1fr; gap:4px; padding:18px 22px}
+    .install-steps{grid-template-columns:1fr}
+    .hero-cta .btn, .download-cta .btn{flex:1 1 100%}
+    .brand span{font-size:17.5px}
+    .btn-nav{padding:10px 15px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .phone,.chip-float,.phone-progress i{animation:none}
+    .reveal{animation:none}
+    .btn,.card,.ring-btn,.ring-dot::after,.step-card{transition:none}
+    .journey-fill,.journey-pulse,.step .node{animation:none}
+    .journey-pulse{display:none}
+  }
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="bg-atmosphere" aria-hidden="true"></div>
 
-  <!-- ================= HEADER ================= -->
-  <header class="site-header">
-    <div class="container nav">
-      <a href="#top" class="brand" aria-label="Reelvyn ARC home">
-        <img src="assets/favicon-32.png" srcset="assets/favicon-32.png 1x, assets/icon-192.png 2x" width="34" height="34" alt="Reelvyn ARC RA logo" />
-        <span>Reelvyn ARC</span>
-      </a>
-      <nav aria-label="Main navigation">
-        <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span></button>
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#features">Features</a></li>
-          <li><a href="#how-it-works">How It Works</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#community">Community</a></li>
-          <li><a href="#download" class="nav-cta">Download</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<div id="scene" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
 
-  <main id="main">
-    <!-- ================= HERO ================= -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container">
-        <div class="hero-logo-wrap">
-          <img class="hero-logo" src="assets/ra-logo-256.png" srcset="assets/ra-logo-256.png 1x, assets/ra-logo-512.png 2x" width="210" height="210" alt="Reelvyn ARC RA logo" fetchpriority="high" />
+<header class="nav" id="topnav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Reelvyn ARC home">
+      <img src="assets/ra-logo-256.png" alt="Reelvyn ARC RA logo" width="38" height="38" />
+      <span>Reelvyn <em>ARC</em></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-nav" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+      Download
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="orb-clip" aria-hidden="true"><div class="orb" style="width:460px;height:460px;top:-120px;right:-80px;background:rgba(124,58,237,.30)"></div></div>
+    <div class="orb-clip" aria-hidden="true"><div class="orb" style="width:360px;height:360px;bottom:-60px;left:-120px;background:rgba(34,211,238,.16)"></div></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Video Clipping &amp; YouTube Shorts Maker for Windows, on Your Local Computer</p>
+          <h1>Turn Long Videos into <span class="grad">Viral Shorts</span>, on Your Local Computer.</h1>
+          <p class="lede">Your personal free video clipping studio and YouTube Shorts maker, running on your local computer. Discover exciting moments, create engaging Shorts, and export ready-to-publish videos — processed locally on your PC, not in the cloud.</p>
+          <ul class="badges">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free to Use</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No Mandatory API Key</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Local Processing</li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+              Download for Windows
+            </a>
+            <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
+          </div>
+          <p class="hero-meta"><b>Version 1.1.0</b> · Windows 10 / 11 (64-bit) · Free, no account needed</p>
         </div>
 
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Video Clipping &amp; YouTube Shorts Maker for Windows, on Your Local Computer</p>
-        <h1 id="hero-title">Reelvyn ARC</h1>
-        <p class="tagline">Turn Long Videos into <em>Viral Shorts</em>, on Your Local Computer.</p>
-        <p class="lead">Your personal free video clipping studio and YouTube Shorts maker, running on your local computer. Discover exciting moments, create engaging Shorts, and export ready-to-publish videos — processed locally on your PC, not in the cloud.</p>
-
-        <div class="hero-actions">
-          <!-- Download: v1.1.0 Windows installer -->
-          <a class="btn btn-primary js-download" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m6 11 6 6 6-6"/><path d="M5 20h14"/></svg>
-            Download for Windows
-          </a>
-          <p class="download-meta">Version 1.1.0 · Windows 10 / 11 (64-bit) · 324 MB installer</p>
-        </div>
-
-        <ul class="badges" aria-label="Highlights">
-          <li class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free to Use</li>
-          <li class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No Mandatory API Key</li>
-          <li class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Local Processing</li>
-        </ul>
-
-        <!-- Interactive app preview -->
-        <div class="preview reveal">
-          <div class="preview-inner">
-            <div class="preview-bar"><i></i><i></i><i></i><span>Reelvyn ARC — Local Highlight Shorts Studio</span></div>
-            <div class="preview-body">
-              <div class="pv-source" id="pv-source">
-                <span class="pv-label">9:16 Short · Captions &amp; Branding</span>
-                <div class="pv-stage">
-                  <video class="pv-video" id="source-preview-video" src="assets/source-preview.mp4" poster="assets/source-preview-poster.jpg" preload="metadata" playsinline aria-label="Reelvyn ARC 9:16 Shorts preview with captions and logo"></video>
-                  <button class="pv-play" id="pv-play-overlay" type="button" aria-label="Play source video preview">
-                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
-                  </button>
-                </div>
-                <div class="pv-wave" aria-hidden="true">
-                  <b style="height:30%;animation-delay:-.1s"></b><b style="height:45%;animation-delay:-.3s"></b><b style="height:35%;animation-delay:-.5s"></b><b style="height:55%;animation-delay:-.2s"></b><b style="height:40%;animation-delay:-.6s"></b><b class="hot" style="height:90%;animation-delay:-.4s"></b><b class="hot" style="height:100%;animation-delay:-.1s"></b><b class="hot" style="height:80%;animation-delay:-.7s"></b><b style="height:42%;animation-delay:-.3s"></b><b style="height:30%;animation-delay:-.5s"></b><b style="height:38%;animation-delay:-.2s"></b><b style="height:50%;animation-delay:-.8s"></b><b style="height:34%;animation-delay:-.4s"></b><b class="hot" style="height:85%;animation-delay:-.6s"></b><b class="hot" style="height:95%;animation-delay:-.2s"></b><b style="height:44%;animation-delay:-.1s"></b><b style="height:28%;animation-delay:-.5s"></b><b style="height:36%;animation-delay:-.3s"></b><b style="height:48%;animation-delay:-.7s"></b><b style="height:32%;animation-delay:-.4s"></b>
-                </div>
-                <div class="pv-controls">
-                  <button class="pv-ctrl-btn" id="pv-toggle-btn" type="button" aria-label="Play source video">
-                    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
-                  </button>
-                  <input class="pv-timeline" id="pv-timeline" type="range" min="0" max="100" step="0.1" value="0" aria-label="Source video timeline" />
-                  <span class="pv-time" id="pv-time">0:00 / 0:39</span>
-                  <button class="pv-ctrl-btn" id="pv-mute-btn" type="button" aria-label="Mute audio">
-                    <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                    <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-                  </button>
-                </div>
-              </div>
-              <div class="pv-clips">
-                <div class="pv-clip"><span class="pv-thumb"></span><div class="pv-meta"><strong>Moment 01 · Reaction</strong><small>28s · 9:16 · captions</small><div class="pv-bar"><i style="width:92%"></i></div></div></div>
-                <div class="pv-clip"><span class="pv-thumb"></span><div class="pv-meta"><strong>Moment 02 · Humor</strong><small>24s · 9:16 · captions</small><div class="pv-bar"><i style="width:81%"></i></div></div></div>
-                <div class="pv-clip"><span class="pv-thumb"></span><div class="pv-meta"><strong>Moment 03 · Surprise</strong><small>30s · 9:16 · captions</small><div class="pv-bar"><i style="width:74%"></i></div></div></div>
-              </div>
+        <div class="phone-stage" aria-hidden="true">
+          <div class="phone-glow"></div>
+          <div class="phone">
+            <div class="phone-screen"></div>
+            <div class="phone-notch"></div>
+            <div class="phone-watermark"><img src="assets/ra-logo-256.png" alt="" />REELVYN ARC</div>
+            <div class="phone-score"><b>92</b><span>Moment score</span></div>
+            <div class="phone-play">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
             </div>
+            <p class="phone-captions" id="captions">
+              <span class="w">This</span> <span class="w">moment</span> <span class="w">was</span>
+              <span class="w">too</span> <span class="w">good</span> <span class="w">to</span> <span class="w">miss!</span>
+            </p>
+            <div class="phone-rail">
+              <figure>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.6 6.7C19.5 16.1 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>
+                <figcaption>Like</figcaption>
+              </figure>
+              <figure>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                <figcaption>Comment</figcaption>
+              </figure>
+              <figure>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5.5 20 12l-7 6.5v-4C7 14.5 4.5 16.5 3 19c0-6 3.5-10 10-10.5z"/></svg>
+                <figcaption>Share</figcaption>
+              </figure>
+            </div>
+            <div class="phone-bottom">
+              <b>Reelvyn ARC — Local Highlight Shorts Studio</b>
+              <span>9:16 Short · Captions &amp; Branding</span>
+            </div>
+            <span class="phone-time">0:00 / 0:39</span>
+            <div class="phone-progress"><i></i></div>
+          </div>
+          <div class="chip-float chip-a">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>
+            AI moment detection
+          </div>
+          <div class="chip-float chip-b">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 12h6M7 15.5h9"/></svg>
+            Word-by-word captions
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ================= FEATURES ================= -->
-    <section class="section" id="features" aria-labelledby="features-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">Features</span>
-          <h2 id="features-title">Video clipping software that runs on your local computer</h2>
-          <p>Reelvyn ARC is a free video clipping and YouTube Shorts maker for Windows, running on your local computer. It finds the moments worth sharing in long videos and turns them into vertical clips with captions.</p>
+  <!-- ================= FEATURES ================= -->
+  <section class="section" id="features">
+    <div class="orb-clip" aria-hidden="true"><div class="orb" style="width:420px;height:420px;top:6%;left:-180px;background:rgba(124,58,237,.20)"></div></div>
+    <div class="wrap">
+      <p class="kicker reveal">Features</p>
+      <h2 class="reveal">Video clipping software that runs on your local computer</h2>
+      <p class="sub reveal d1">Reelvyn ARC is a free video clipping and YouTube Shorts maker for Windows, running on your local computer. It finds the moments worth sharing in long videos and turns them into vertical clips with captions.</p>
+
+      <div class="ring-carousel reveal" id="highlight-ring">
+        <div class="ring-stage" id="ring-stage" tabindex="0" role="region" aria-roledescription="carousel"
+             aria-label="Features carousel: nine feature cards, from Free to Use to Batch Export. Drag or swipe sideways to spin, or use the arrow keys.">
+          <div class="ring" id="ring">
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5C10 6 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 1 0-2.5-2.5C14 6 12 7 12 7z"/></svg></div>
+          <h3>Free to Use</h3>
+          <p>Use Reelvyn ARC without a subscription. You don't need an account or a license key.</p>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3"/><path d="M16 4l3.5 3.5"/><path d="M13.5 6.5 17 10"/></svg></div>
+          <h3>No Mandatory API Key</h3>
+          <p>The built-in local mode works out of the box, with no external API key to set up. You can optionally connect your own Google Gemini key for extra context-aware scoring.</p>
+          <span class="tag">Gemini integration is optional</span>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2.5"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+          <h3>Local Processing</h3>
+          <p>Transcription, scoring, face detection and rendering run on your Windows computer. With local video files, it works fully offline.</p>
+          <span class="tag">Offline with local files</span>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v3l2 2"/></svg></div>
+          <h3>Moment Detection on Your Computer</h3>
+          <p>Combines speech transcription, semantic context scoring, audio reaction analysis and visual/facecam analysis to rank potentially engaging moments.</p>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9z"/></svg></div>
+          <h3>Automatic Shorts Generation</h3>
+          <p>Turns one long video into up to 25 Shorts per run, each 10–90 seconds long. Very long VODs are processed in resumable batches.</p>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 11h5M7 14.5h10"/></svg></div>
+          <h3>Smart Captions</h3>
+          <p>Burned-in captions with word-by-word highlighting, in several styles. An SRT subtitle file is saved with every clip. Captions are English only.</p>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="m10.5 9.5 4 2.5-4 2.5z"/></svg></div>
+          <h3>Vertical Video Export</h3>
+          <p>Export 9:16 videos at 1080×1920 for YouTube Shorts, Instagram Reels and TikTok. 4:5, 1:1 and 16:9 are also available.</p>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></div>
+          <h3>Custom Editing</h3>
+          <p>Choose from facecam layouts (split screen, floating picture-in-picture, fill or full gameplay). Add reaction zoom, your own logo watermark and a streamer credit badge, then preview before export.</p>
+        </article>
+
+        <article class="card ring-card" data-ring-card>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12.5 9 4.5 9-4.5"/><path d="m3 17 9 4.5 9-4.5"/></svg></div>
+          <h3>Batch Export</h3>
+          <p>Render several Shorts from one video in a single run. Save them one at a time or download them all as a ZIP with their SRT files.</p>
+        </article>
+          </div>
         </div>
-
-        <div class="features-grid">
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
-            <h3>Free to Use</h3>
-            <p>Use Reelvyn ARC without a subscription. You don't need an account or a license key.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3"/><path d="m16 7 3 3"/><path d="M3 3l18 18"/></svg></div>
-            <h3>No Mandatory API Key</h3>
-            <p>The built-in local mode works out of the box, with no external API key to set up. You can optionally connect your own Google Gemini key for extra context-aware scoring.</p>
-            <span class="tag optional">Gemini integration is optional</span>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
-            <h3>Local Processing</h3>
-            <p>Transcription, scoring, face detection and rendering run on your Windows computer. With local video files, it works fully offline.</p>
-            <span class="tag">Offline with local files</span>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-5 3.6L16.5 20 12 16.6 7.5 20 9 13.6 4 10l6.1-1.2Z"/></svg></div>
-            <h3>Moment Detection on Your Computer</h3>
-            <p>Combines speech transcription, semantic context scoring, audio reaction analysis and visual/facecam analysis to rank potentially engaging moments.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h8l-1 8 9-12h-8Z"/></svg></div>
-            <h3>Automatic Shorts Generation</h3>
-            <p>Turns one long video into up to 25 Shorts per run, each 10–90 seconds long. Very long VODs are processed in resumable batches.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4"/><path d="M13 15h4"/><path d="M7 11h10"/></svg></div>
-            <h3>Smart Captions</h3>
-            <p>Burned-in captions with word-by-word highlighting, in several styles. An SRT subtitle file is saved with every clip. Captions are English only.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-            <h3>Vertical Video Export</h3>
-            <p>Export 9:16 videos at 1080×1920 for YouTube Shorts, Instagram Reels and TikTok. 4:5, 1:1 and 16:9 are also available.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></div>
-            <h3>Custom Editing</h3>
-            <p>Choose from facecam layouts (split screen, floating picture-in-picture, fill or full gameplay). Add reaction zoom, your own logo watermark and a streamer credit badge, then preview before export.</p>
-          </article>
-
-          <article class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg></div>
-            <h3>Batch Export</h3>
-            <p>Render several Shorts from one video in a single run. Save them one at a time or download them all as a ZIP with their SRT files.</p>
-          </article>
+        <div class="ring-controls">
+          <button class="ring-btn" id="ring-prev" type="button" aria-label="Previous feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
+          </button>
+          <div class="ring-dots">
+            <button class="ring-dot is-active" type="button" data-ring-dot="0" aria-label="Show Free to Use"></button>
+            <button class="ring-dot" type="button" data-ring-dot="1" aria-label="Show No Mandatory API Key"></button>
+            <button class="ring-dot" type="button" data-ring-dot="2" aria-label="Show Local Processing"></button>
+            <button class="ring-dot" type="button" data-ring-dot="3" aria-label="Show Moment Detection on Your Computer"></button>
+            <button class="ring-dot" type="button" data-ring-dot="4" aria-label="Show Automatic Shorts Generation"></button>
+            <button class="ring-dot" type="button" data-ring-dot="5" aria-label="Show Smart Captions"></button>
+            <button class="ring-dot" type="button" data-ring-dot="6" aria-label="Show Vertical Video Export"></button>
+            <button class="ring-dot" type="button" data-ring-dot="7" aria-label="Show Custom Editing"></button>
+            <button class="ring-dot" type="button" data-ring-dot="8" aria-label="Show Batch Export"></button>
+          </div>
+          <button class="ring-btn" id="ring-next" type="button" aria-label="Next feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg>
+          </button>
         </div>
       </div>
-    </section>
 
-    <!-- ================= HOW IT WORKS ================= -->
-    <section class="section" id="how-it-works" aria-labelledby="how-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">How It Works</span>
-          <h2 id="how-title">From long video to Shorts in five steps</h2>
-          <p>Reelvyn ARC works as a long-video-to-Shorts converter: it searches for moments on your local computer, and you stay in control of the final cut.</p>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="section" id="how-it-works">
+    <div class="orb-clip" aria-hidden="true"><div class="orb" style="width:400px;height:400px;top:20%;right:-170px;background:rgba(34,211,238,.14)"></div></div>
+    <div class="wrap">
+      <p class="kicker reveal">How It Works</p>
+      <h2 class="reveal">From long video to Shorts in five steps</h2>
+      <p class="sub reveal d1">Reelvyn ARC works as a long-video-to-Shorts converter: it searches for moments on your local computer, and you stay in control of the final cut.</p>
+
+      <div class="steps">
+        <div class="journey-track" aria-hidden="true">
+          <div class="journey-fill"></div>
+          <div class="journey-pulse"></div>
         </div>
 
-        <ol class="steps">
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
-            <h3><small>01</small>Add Your Video</h3>
+        <div class="step reveal">
+          <div class="step-card" data-tilt>
+            <div class="node">01</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+            <h3>Add Your Video</h3>
             <p>Paste a YouTube or Twitch VOD link, or pick a local video file (MP4, MKV, MOV, WEBM and more).</p>
-          </li>
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l3-8 4 16 3-8h7"/></svg></div>
-            <h3><small>02</small>Local Analysis</h3>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-card" data-tilt>
+            <div class="node">02</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2.5"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+            <h3>Local Analysis</h3>
             <p>Speech, audio reactions and visuals are analyzed on your computer to find interesting moments.</p>
-          </li>
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></div>
-            <h3><small>03</small>Discover Moments</h3>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-card" data-tilt>
+            <div class="node">03</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 7.5l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></div>
+            <h3>Discover Moments</h3>
             <p>Review ranked clip candidates with scores, categories and transcript snippets.</p>
-          </li>
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">04</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
-            <h3><small>04</small>Customize</h3>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-card" data-tilt>
+            <div class="node">04</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></div>
+            <h3>Customize</h3>
             <p>Pick a layout, captions, zoom and watermark, then preview your Shorts.</p>
-          </li>
-          <li class="step reveal">
-            <div class="step-visual"><span class="step-num">05</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div>
-            <h3><small>05</small>Export</h3>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step-card" data-tilt>
+            <div class="node">05</div>
+            <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="m6.5 8.5 5.5-5.5 5.5 5.5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></div>
+            <h3>Export</h3>
             <p>Save your finished MP4 and SRT files to your computer, one by one or as a ZIP.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= ABOUT / FAQ ================= -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">About</span>
-          <h2 id="about-title">What is Reelvyn ARC?</h2>
-          <p>Reelvyn ARC is a desktop video clipping studio and video shorts maker for Windows that runs on your local computer. It helps creators turn streams, gameplay and long-form videos into short vertical clips without editing every moment by hand.</p>
+          </div>
         </div>
-
-        <div class="about-grid">
-          <article class="card reveal">
-            <h3>How does it create Shorts?</h3>
-            <p>Reelvyn ARC transcribes the video and scores every section for highlight potential. It snaps each clip to natural sentence boundaries, then renders a vertical video with your chosen layout and captions using FFmpeg.</p>
-            <p>With auto-export on, Shorts are rendered as soon as ranking finishes. Turn it off to review and choose the clips yourself first.</p>
-          </article>
-
-          <article class="card reveal">
-            <h3>How does moment detection work?</h3>
-            <p>Several signals are combined: Whisper speech transcription with word timestamps, MiniLM semantic scoring for context such as humor or surprise, audio analysis of loudness and excitement, and YuNet facecam plus visual-motion analysis.</p>
-            <p>Each candidate gets a score broken down into audio, context, visual and completeness.</p>
-          </article>
-
-          <article class="card reveal">
-            <h3>Why local processing?</h3>
-            <p>The models are included in the app and run on your own computer, so your videos aren't uploaded to a cloud editing service. Local video files can be processed completely offline.</p>
-            <p>Intel QuickSync hardware encoding is used when available, with automatic CPU fallback.</p>
-          </article>
-
-          <article class="card reveal">
-            <h3>Do I need an API key?</h3>
-            <p>No. <strong>Local mode</strong> is the default mode and needs no key. If you want, you can add your own Google Gemini API key in settings for optional extra scoring. The key is stored encrypted on your PC.</p>
-            <p>Internet is only needed for YouTube/Twitch links, the optional Gemini mode, and the optional <code>base.en</code> speech model download.</p>
-          </article>
-        </div>
-
-        <div class="card requirements reveal">
-          <h3>System requirements</h3>
-          <table class="req-table">
-            <tbody>
-              <tr><th scope="row">Operating system</th><td>Windows 10 (64-bit, version 1903+) or Windows 11 (64-bit)</td></tr>
-              <tr><th scope="row">Processor</th><td>64-bit dual-core CPU with AVX2 · Intel Core i5 (10th Gen+) or AMD Ryzen 5+ recommended</td></tr>
-              <tr><th scope="row">Memory</th><td>8 GB RAM minimum · 16 GB recommended</td></tr>
-              <tr><th scope="row">Storage</th><td>About 800 MB for the app plus about 2 GB working space</td></tr>
-              <tr><th scope="row">Language</th><td>English speech and captions</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= DOWNLOAD ================= -->
-    <section class="section" id="download" aria-labelledby="download-title">
-      <div class="container">
-        <div class="cta reveal">
-          <img src="assets/ra-logo-256.png" width="88" height="88" alt="Reelvyn ARC RA logo" loading="lazy" />
-          <h2 id="download-title">Download Reelvyn ARC — YouTube Shorts Maker for Windows</h2>
-          <p>Get the free video clipping app and video shorts maker for your PC. Python, FFmpeg and the models are all included in the installer — everything runs on your local computer.</p>
-          <!-- Download: v1.1.0 Windows installer -->
-          <a class="btn btn-primary js-download" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m6 11 6 6 6-6"/><path d="M5 20h14"/></svg>
-            Download for Windows
-          </a>
-          <a class="btn btn-ghost" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-1.1.0-Portable-win64.zip">Portable (.zip)</a> <a class="btn btn-ghost" href="https://github.com/ShariarRafi748-ai/ReelvynARC" target="_blank" rel="noopener noreferrer">View source on GitHub</a> <p class="download-meta" style="margin:14px auto 0">Version 1.1.0 · ReelvynARC-Setup-1.1.0-win64.exe · 324 MB</p>
-
-          <ol class="install-steps">
-            <li><span>Click <strong>Download for Windows</strong> to get the installer (.exe).</span></li>
-            <li><span>Run the installer. If Windows SmartScreen appears, choose <em>More info → Run anyway</em>.</span></li>
-            <li><span>Follow the setup steps. The Visual C++ runtime and WebView2 are installed automatically if your PC needs them.</span></li>
-            <li><span>Open Reelvyn ARC from the Start Menu or desktop shortcut and add your first video.</span></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SOCIAL ================= -->
-    <section class="section" id="community" aria-labelledby="community-title" style="padding-top:20px">
-      <div class="container">
-        <div class="section-head reveal" style="margin-bottom:36px">
-          <span class="kicker">Community</span>
-          <h2 id="community-title">Follow Reelvyn ARC</h2>
-          <p>Get updates, tips and new releases.</p>
-        </div>
-        <div class="social-row reveal">
-          <a class="social youtube" href="https://www.youtube.com/@ReelvynARC" target="_blank" rel="noopener noreferrer" aria-label="Reelvyn ARC on YouTube">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
-          </a>
-          <a class="social facebook" href="https://www.facebook.com/61596987598414/" target="_blank" rel="noopener noreferrer" aria-label="Reelvyn ARC on Facebook">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M24 12c0-6.627-5.373-12-12-12S0 5.373 0 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12Z"/></svg>
-          </a>
-          <a class="social github" href="https://github.com/ShariarRafi748-ai/ReelvynARC" target="_blank" rel="noopener noreferrer" aria-label="Reelvyn ARC on GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a> <a class="social instagram" href="https://www.instagram.com/reelvynarc/" target="_blank" rel="noopener noreferrer" aria-label="Reelvyn ARC on Instagram">
-            <svg viewBox="-1 -1 26 26" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ================= FOOTER ================= -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#top" class="brand" aria-label="Reelvyn ARC home">
-            <img src="assets/favicon-32.png" srcset="assets/favicon-32.png 1x, assets/icon-192.png 2x" width="34" height="34" alt="Reelvyn ARC RA logo" loading="lazy" />
-            <span>Reelvyn ARC</span>
-          </a>
-          <p class="motto">Create More. Edit Less. Go Viral.</p>
-          <p>Free video clipping and YouTube Shorts maker for Windows, running on your local computer.</p>
-        </div>
-        <nav class="footer-col" aria-label="Footer navigation">
-          <h3>Product</h3>
-          <ul>
-            <li><a href="#download">Download</a></li>
-            <li><a href="#features">Features</a></li>
-            <li><a href="#about">About</a></li>
-          </ul>
-        </nav>
-        <div class="footer-col">
-          <h3>Follow</h3>
-          <ul>
-            <li><a href="https://github.com/ShariarRafi748-ai/ReelvynARC" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a></li><li><a href="https://www.youtube.com/@ReelvynARC" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>YouTube</a></li>
-            <li><a href="https://www.facebook.com/61596987598414/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M24 12c0-6.627-5.373-12-12-12S0 5.373 0 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12Z"/></svg>Facebook</a></li>
-            <li><a href="https://www.instagram.com/reelvynarc/" target="_blank" rel="noopener noreferrer"><svg viewBox="-1 -1 26 26" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>Instagram</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="year">2026</span> Reelvyn ARC. All rights reserved.</p>
-        <p>ReelvynARC.tech</p>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js" defer></script>
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-sticky reveal">
+          <img class="logo-big" src="assets/ra-logo-256.png" alt="Reelvyn ARC RA logo" width="92" height="92" />
+          <p class="kicker">About</p>
+          <h2>What is Reelvyn ARC?</h2>
+          <p class="sub">Reelvyn ARC is a desktop video clipping studio and video shorts maker for Windows that runs on your local computer. It helps creators turn streams, gameplay and long-form videos into short vertical clips without editing every moment by hand.</p>
+        </div>
+
+        <div class="qa-stack">
+          <details class="qa reveal" open>
+            <summary>How does it create Shorts?
+              <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+            </summary>
+            <div class="qa-body">
+              <p>Reelvyn ARC transcribes the video and scores every section for highlight potential. It snaps each clip to natural sentence boundaries, then renders a vertical video with your chosen layout and captions using FFmpeg.</p>
+              <p>With auto-export on, Shorts are rendered as soon as ranking finishes. Turn it off to review and choose the clips yourself first.</p>
+            </div>
+          </details>
+
+          <details class="qa reveal d1">
+            <summary>How does moment detection work?
+              <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+            </summary>
+            <div class="qa-body">
+              <p>Several signals are combined: Whisper speech transcription with word timestamps, MiniLM semantic scoring for context such as humor or surprise, audio analysis of loudness and excitement, and YuNet facecam plus visual-motion analysis.</p>
+              <p>Each candidate gets a score broken down into audio, context, visual and completeness.</p>
+            </div>
+          </details>
+
+          <details class="qa reveal d2">
+            <summary>Why local processing?
+              <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+            </summary>
+            <div class="qa-body">
+              <p>The models are included in the app and run on your own computer, so your videos aren't uploaded to a cloud editing service. Local video files can be processed completely offline.</p>
+              <p>Intel QuickSync hardware encoding is used when available, with automatic CPU fallback.</p>
+            </div>
+          </details>
+
+          <details class="qa reveal d3">
+            <summary>Do I need an API key?
+              <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+            </summary>
+            <div class="qa-body">
+              <p>No. <b>Local mode</b> is the default mode and needs no key. If you want, you can add your own Google Gemini API key in settings for optional extra scoring. The key is stored encrypted on your PC.</p>
+              <p>Internet is only needed for YouTube/Twitch links, the optional Gemini mode, and the optional <b>base.en</b> speech model download.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <h3 class="reveal" style="font-size:26px;font-weight:700;margin-top:84px">System requirements</h3>
+      <dl class="req-panel reveal d1">
+        <div class="req-row">
+          <dt>Operating system</dt>
+          <dd>Windows 10 (64-bit, version 1903+) or Windows 11 (64-bit)</dd>
+        </div>
+        <div class="req-row">
+          <dt>Processor</dt>
+          <dd>64-bit dual-core CPU with AVX2 · Intel Core i5 (10th Gen+) or AMD Ryzen 5+ recommended</dd>
+        </div>
+        <div class="req-row">
+          <dt>Memory</dt>
+          <dd>8 GB RAM minimum · 16 GB recommended</dd>
+        </div>
+        <div class="req-row">
+          <dt>Storage</dt>
+          <dd>About 800 MB for the app plus about 2 GB working space</dd>
+        </div>
+        <div class="req-row">
+          <dt>Language</dt>
+          <dd>English speech and captions</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= DOWNLOAD ================= -->
+  <section class="section" id="download">
+    <div class="wrap">
+      <div class="download-panel reveal">
+        <img class="logo-big" src="assets/ra-logo-256.png" alt="Reelvyn ARC RA logo" width="78" height="78" />
+        <p class="kicker">Download</p>
+        <h2>Download Reelvyn ARC — YouTube Shorts Maker for Windows</h2>
+        <p class="sub">Get the free video clipping app and video shorts maker for your PC. Python, FFmpeg and the models are all included in the installer — everything runs on your local computer.</p>
+
+        <div class="download-cta">
+          <a class="btn btn-primary" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-1.1.0-Portable-win64.zip">Portable (.zip)</a>
+          <a class="btn btn-ghost" href="https://github.com/ShariarRafi748-ai/ReelvynARC" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            View source on GitHub
+          </a>
+        </div>
+        <p class="version-line">Version 1.1.0 · ReelvynARC-Setup-1.1.0-win64.exe · 324 MB</p>
+
+        <ol class="install-steps">
+          <li>Click <b>Download for Windows</b> to get the installer (.exe).</li>
+          <li>Run the installer. If Windows SmartScreen appears, choose <em>More info → Run anyway</em>.</li>
+          <li>Follow the setup steps. The Visual C++ runtime and WebView2 are installed automatically if your PC needs them.</li>
+          <li>Open Reelvyn ARC from the Start Menu or desktop shortcut and add your first video.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq" style="padding-bottom:40px">
+    <div class="orb-clip" aria-hidden="true"><div class="orb" style="width:380px;height:380px;bottom:0;left:-160px;background:rgba(124,58,237,.18)"></div></div>
+    <div class="wrap">
+      <p class="kicker reveal">FAQ</p>
+      <h2 class="reveal">Frequently Asked Questions</h2>
+
+      <div class="qa-stack" style="margin-top:48px;max-width:860px">
+        <details class="qa reveal">
+          <summary>Is Reelvyn ARC free?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+          </summary>
+          <div class="qa-body"><p>Yes. Reelvyn ARC is free to use. It has no account, subscription or license key.</p></div>
+        </details>
+
+        <details class="qa reveal d1">
+          <summary>Do I need an API key to use Reelvyn ARC?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+          </summary>
+          <div class="qa-body"><p>No. Reelvyn ARC uses its built-in local mode by default, which needs no API key. You can optionally add your own Google Gemini API key for additional context-aware scoring.</p></div>
+        </details>
+
+        <details class="qa reveal d2">
+          <summary>Does Reelvyn ARC work offline?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+          </summary>
+          <div class="qa-body"><p>Yes, when you process local video files in local mode. Processing YouTube or Twitch URLs, the optional Gemini mode and the optional base.en speech model download need an internet connection.</p></div>
+        </details>
+
+        <details class="qa reveal d3">
+          <summary>Which video sources are supported?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+          </summary>
+          <div class="qa-body"><p>Public YouTube videos, Twitch VODs and local video files such as MP4, MKV, MOV, WEBM, M4V and AVI.</p></div>
+        </details>
+
+        <details class="qa reveal d3">
+          <summary>What are the system requirements?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></span>
+          </summary>
+          <div class="qa-body"><p>Windows 10 (64-bit, version 1903 or later) or Windows 11 (64-bit), a 64-bit CPU with AVX2, 8 GB RAM (16 GB recommended) and about 800 MB of disk space plus working space for clips.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top" aria-label="Reelvyn ARC home">
+        <img src="assets/ra-logo-256.png" alt="Reelvyn ARC RA logo" width="38" height="38" />
+        <span>Reelvyn <em>ARC</em></span>
+      </a>
+      <p>Free video clipping for Windows, on your local computer: Reelvyn ARC is a YouTube Shorts maker that turns long videos into vertical Shorts with smart captions, processed locally on your PC.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#about">About</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/ShariarRafi748-ai/ReelvynARC" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+  <p class="footer-base">© 2026 Reelvyn ARC · Version 1.1.0 · Runs locally on your Windows PC</p>
+</footer>
+
+<script src="assets/three.min.js"></script>
+<script>
+(function () {
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Nav shadow ---------- */
+  var nav = document.getElementById("topnav");
+  function onScroll() { nav.classList.toggle("scrolled", window.scrollY > 24); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* Scroll reveal is CSS-only (view timeline), content visible by default */
+
+  /* ---------- Caption word highlight ---------- */
+  var words = document.querySelectorAll("#captions .w");
+  if (words.length && !reduced) {
+    var wi = 0;
+    setInterval(function () {
+      words.forEach(function (w) { w.classList.remove("on"); });
+      words[wi % words.length].classList.add("on");
+      wi++;
+    }, 420);
+  } else if (words.length) {
+    words[4].classList.add("on");
+  }
+
+  /* ---------- How It Works: subtle 3D tilt + spotlight on step cards ---------- */
+  if (!reduced && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.querySelectorAll("[data-tilt]").forEach(function (card) {
+      card.addEventListener("pointermove", function (e) {
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width;
+        var py = (e.clientY - r.top) / r.height;
+        card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+        card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+        card.style.transform =
+          "translateY(-5px) rotateX(" + ((0.5 - py) * 9).toFixed(2) + "deg)" +
+          " rotateY(" + ((px - 0.5) * 11).toFixed(2) + "deg)";
+      });
+      card.addEventListener("pointerleave", function () {
+        card.style.transform = "";
+      });
+    });
+  }
+
+  /* ---------- 360 feature ring: drag / swipe to spin ---------- */
+  var ringStage = document.getElementById("ring-stage");
+  var ringCards = Array.prototype.slice.call(document.querySelectorAll("[data-ring-card]"));
+  var ringDots = Array.prototype.slice.call(document.querySelectorAll("[data-ring-dot]"));
+  if (ringStage && ringCards.length > 1) {
+    var COUNT = ringCards.length;
+    var STEP = 360 / COUNT; /* degrees between cards (40deg for 9) */
+    var rotation = 0;
+    var dragging = false;
+    var hovering = false;
+    var focused = false;
+    var lastX = 0;
+    var lastT = 0;
+    var velocity = 0; /* degrees per ms */
+    var animId = null;
+    var lastInteract = Date.now();
+
+    function norm(a) { return ((a + 180) % 360 + 360) % 360 - 180; }
+    function frontIndex() { return ((Math.round(-rotation / STEP) % COUNT) + COUNT) % COUNT; }
+
+    function render() {
+      var w = ringCards[0].offsetWidth || 320;
+      var stageW = ringStage.clientWidth || window.innerWidth;
+      /* Place each neighbour just clear of the front card where the stage
+         allows it, so its text is not covered; on phones it peeks from
+         behind the front card's edge instead. */
+      var neighbourX = Math.max(w * 0.48, Math.min(w * 0.92, stageW / 2 - w * 0.41));
+      var radius = neighbourX / Math.sin(STEP * Math.PI / 180);
+      var depth = w * 1.15;
+      var fi = frontIndex();
+      ringCards.forEach(function (card, i) {
+        var a = norm(rotation + i * STEP);
+        var rad = a * Math.PI / 180;
+        var sin = Math.sin(rad), cos = Math.cos(rad);
+        var scale = 0.86 + 0.14 * ((cos + 1) / 2);
+        card.style.transform =
+          "translate(-50%,-50%)" +
+          " translateX(" + (sin * radius).toFixed(1) + "px)" +
+          " translateZ(" + ((cos - 1) * depth).toFixed(1) + "px)" +
+          " rotateY(" + (sin * 42).toFixed(2) + "deg)" +
+          " scale(" + scale.toFixed(3) + ")";
+        /* Front and neighbours read clearly, the next pair peeks faintly,
+           cards round the back fade out until they swing into view. */
+        card.style.opacity = Math.max(0, Math.min(1, (cos + 0.35) / 1.35)).toFixed(3);
+        card.style.zIndex = String(10 + Math.round(cos * 10));
+        card.classList.toggle("is-front", i === fi);
+      });
+      ringDots.forEach(function (dot, i) {
+        dot.classList.toggle("is-active", i === fi);
+      });
+    }
+
+    function cancelAnim() {
+      if (animId !== null) { cancelAnimationFrame(animId); animId = null; }
+    }
+
+    function animateTo(target, duration) {
+      cancelAnim();
+      if (reduced || !duration) {
+        rotation = ((target % 360) + 360) % 360;
+        render();
+        return;
+      }
+      var start = rotation;
+      var t0 = performance.now();
+      function frame(now) {
+        var p = Math.min(1, (now - t0) / duration);
+        var ease = 1 - Math.pow(1 - p, 3);
+        rotation = start + (target - start) * ease;
+        render();
+        if (p < 1) {
+          animId = requestAnimationFrame(frame);
+        } else {
+          animId = null;
+          rotation = ((target % 360) + 360) % 360;
+          render();
+        }
+      }
+      animId = requestAnimationFrame(frame);
+    }
+
+    function snap(projected) {
+      var target = Math.round(projected / STEP) * STEP;
+      var dist = Math.abs(target - rotation);
+      animateTo(target, Math.min(750, 320 + dist * 2.2));
+    }
+
+    function goToIndex(i) {
+      var base = -i * STEP;
+      var target = base + 360 * Math.round((rotation - base) / 360);
+      animateTo(target, 650);
+    }
+
+    function stepBy(dir) { /* dir +1 = next card to front */
+      var target = Math.round(rotation / STEP) * STEP - dir * STEP;
+      animateTo(target, 650);
+    }
+
+    ringStage.addEventListener("pointerdown", function (e) {
+      dragging = true;
+      cancelAnim();
+      lastX = e.clientX;
+      lastT = performance.now();
+      velocity = 0;
+      lastInteract = Date.now();
+      ringStage.classList.add("dragging");
+      try { ringStage.setPointerCapture(e.pointerId); } catch (err) {}
+    });
+
+    ringStage.addEventListener("pointermove", function (e) {
+      if (!dragging) return;
+      var now = performance.now();
+      var dx = e.clientX - lastX;
+      var dt = Math.max(1, now - lastT);
+      var dDeg = dx * 0.22;
+      rotation += dDeg;
+      velocity = velocity * 0.75 + (dDeg / dt) * 0.25;
+      lastX = e.clientX;
+      lastT = now;
+      lastInteract = Date.now();
+      render();
+    });
+
+    function endDrag(withMomentum) {
+      if (!dragging) return;
+      dragging = false;
+      ringStage.classList.remove("dragging");
+      lastInteract = Date.now();
+      var fling = 0;
+      if (withMomentum) {
+        fling = Math.max(-120, Math.min(120, velocity * 180));
+      }
+      velocity = 0;
+      snap(rotation + fling);
+    }
+    ringStage.addEventListener("pointerup", function () { endDrag(true); });
+    /* Vertical page scroll takes over -> pointercancel: settle without momentum */
+    ringStage.addEventListener("pointercancel", function () { endDrag(false); });
+
+    ringStage.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); lastInteract = Date.now(); stepBy(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); lastInteract = Date.now(); stepBy(-1); }
+    });
+
+    ringStage.addEventListener("mouseenter", function () { hovering = true; });
+    ringStage.addEventListener("mouseleave", function () {
+      hovering = false;
+      lastInteract = Date.now();
+    });
+    ringStage.addEventListener("focusin", function () { focused = true; });
+    ringStage.addEventListener("focusout", function () {
+      focused = false;
+      lastInteract = Date.now();
+    });
+
+    var prevBtn = document.getElementById("ring-prev");
+    var nextBtn = document.getElementById("ring-next");
+    if (prevBtn) prevBtn.addEventListener("click", function () {
+      lastInteract = Date.now(); stepBy(-1);
+    });
+    if (nextBtn) nextBtn.addEventListener("click", function () {
+      lastInteract = Date.now(); stepBy(1);
+    });
+    ringDots.forEach(function (dot) {
+      dot.addEventListener("click", function () {
+        lastInteract = Date.now();
+        goToIndex(parseInt(dot.getAttribute("data-ring-dot"), 10));
+      });
+    });
+
+    /* Gentle auto-rotation: advance one card after ~5s idle,
+       paused while dragging, hovering or focused. */
+    if (!reduced) {
+      setInterval(function () {
+        if (dragging || hovering || focused || document.hidden) return;
+        if (Date.now() - lastInteract > 5000) {
+          lastInteract = Date.now();
+          stepBy(1);
+        }
+      }, 1000);
+    }
+
+    window.addEventListener("resize", render);
+    render();
+  }
+
+  /* ---------- Three.js hero scene ---------- */
+  var host = document.getElementById("scene");
+  if (!window.THREE || !host) return;
+
+  var renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+  } catch (err) {
+    return; /* CSS gradient background remains */
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.12;
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  host.appendChild(renderer.domElement);
+
+  var scene = new THREE.Scene();
+  scene.fog = new THREE.FogExp2(0x070510, 0.055);
+  var camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 60);
+  camera.position.set(0, 0, 7.2);
+
+  var group = new THREE.Group();
+  scene.add(group);
+
+  /* Soft round sprite texture (glow halo + particles) */
+  function spriteTexture() {
+    var c = document.createElement("canvas");
+    c.width = c.height = 64;
+    var ctx = c.getContext("2d");
+    var g = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+    g.addColorStop(0, "rgba(255,255,255,1)");
+    g.addColorStop(0.35, "rgba(255,255,255,.65)");
+    g.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 64, 64);
+    return new THREE.CanvasTexture(c);
+  }
+
+  /* Lights for the glassy play button */
+  scene.add(new THREE.AmbientLight(0x9d8fff, 0.65));
+  var keyLight = new THREE.DirectionalLight(0xffffff, 2.1);
+  keyLight.position.set(3.5, 4.5, 6);
+  scene.add(keyLight);
+  var violetLight = new THREE.PointLight(0x8b5cf6, 26, 22);
+  violetLight.position.set(-4.5, 2.5, 4.5);
+  scene.add(violetLight);
+  var cyanLight = new THREE.PointLight(0x22d3ee, 18, 22);
+  cyanLight.position.set(4.5, -2.5, 4.5);
+  scene.add(cyanLight);
+
+  /* ---------- 3D play button: extruded triangle inside a glowing ring ---------- */
+  var playGroup = new THREE.Group();
+  group.add(playGroup);
+
+  var VIOLET = new THREE.Color(0x8b5cf6);
+  var CYAN = new THREE.Color(0x22d3ee);
+
+  /* Paint a violet-to-cyan gradient into a geometry's vertex colours.
+     mode "angle" sweeps around the ring, mode "x" runs left to right. */
+  function paintGradient(geo, mode) {
+    var posAttr = geo.attributes.position;
+    var colors = new Float32Array(posAttr.count * 3);
+    var tmp = new THREE.Color();
+    for (var vi = 0; vi < posAttr.count; vi++) {
+      var vx = posAttr.getX(vi), vy = posAttr.getY(vi);
+      var f;
+      if (mode === "angle") {
+        f = (Math.atan2(vy, vx) / (Math.PI * 2)) + 0.5;
+        f = 0.5 + 0.5 * Math.sin(f * Math.PI * 2 - Math.PI / 2);
+      } else {
+        f = Math.max(0, Math.min(1, (vx + 0.65) / 1.45));
+      }
+      tmp.copy(VIOLET).lerp(CYAN, f);
+      colors[vi * 3] = tmp.r; colors[vi * 3 + 1] = tmp.g; colors[vi * 3 + 2] = tmp.b;
+    }
+    geo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+    return geo;
+  }
+
+  /* Halo glow behind the button */
+  var halo = new THREE.Sprite(new THREE.SpriteMaterial({
+    map: spriteTexture(), color: 0x7c3aed, transparent: true, opacity: 0.38,
+    depthWrite: false, blending: THREE.AdditiveBlending
+  }));
+  halo.scale.setScalar(5.6);
+  halo.position.z = -0.55;
+  playGroup.add(halo);
+
+  /* Glass disc the button sits on */
+  var disc = new THREE.Mesh(
+    new THREE.CylinderGeometry(1.52, 1.52, 0.16, 72),
+    new THREE.MeshPhysicalMaterial({
+      color: 0x2a1656, metalness: 0.15, roughness: 0.18,
+      clearcoat: 0.7, clearcoatRoughness: 0.25,
+      transparent: true, opacity: 0.46, emissive: 0x2e1065, emissiveIntensity: 0.55
+    })
+  );
+  disc.rotation.x = Math.PI / 2;
+  disc.position.z = -0.14;
+  playGroup.add(disc);
+
+  /* Main glowing ring, violet sweeping into cyan */
+  var mainRing = new THREE.Mesh(
+    paintGradient(new THREE.TorusGeometry(1.54, 0.085, 26, 140), "angle"),
+    new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.95 })
+  );
+  playGroup.add(mainRing);
+
+  /* Soft outer bloom ring */
+  var bloomRing = new THREE.Mesh(
+    paintGradient(new THREE.TorusGeometry(1.54, 0.17, 20, 110), "angle"),
+    new THREE.MeshBasicMaterial({
+      vertexColors: true, transparent: true, opacity: 0.13,
+      depthWrite: false, blending: THREE.AdditiveBlending
+    })
+  );
+  bloomRing.position.z = -0.04;
+  playGroup.add(bloomRing);
+
+  /* Fine inner ring for detail */
+  var innerRing = new THREE.Mesh(
+    new THREE.TorusGeometry(1.3, 0.016, 10, 130),
+    new THREE.MeshBasicMaterial({ color: 0x67e8f9, transparent: true, opacity: 0.5 })
+  );
+  innerRing.position.z = 0.02;
+  playGroup.add(innerRing);
+
+  /* Extruded rounded-triangle play icon */
+  var triShape = new THREE.Shape();
+  triShape.moveTo(-0.55, 0.42);
+  triShape.quadraticCurveTo(-0.55, 0.64, -0.35, 0.547);
+  triShape.lineTo(0.603, 0.102);
+  triShape.quadraticCurveTo(0.82, 0, 0.603, -0.102);
+  triShape.lineTo(-0.351, -0.547);
+  triShape.quadraticCurveTo(-0.55, -0.64, -0.55, -0.42);
+  triShape.lineTo(-0.55, 0.42);
+  var triGeo = new THREE.ExtrudeGeometry(triShape, {
+    depth: 0.34, bevelEnabled: true, bevelThickness: 0.09,
+    bevelSize: 0.07, bevelSegments: 4, curveSegments: 24
+  });
+  triGeo.translate(-0.08, 0, -0.17);
+  paintGradient(triGeo, "x");
+  var playIcon = new THREE.Mesh(triGeo, new THREE.MeshPhysicalMaterial({
+    vertexColors: true, metalness: 0.28, roughness: 0.16,
+    clearcoat: 0.85, clearcoatRoughness: 0.18,
+    transparent: true, opacity: 0.97,
+    emissive: 0x5b21b6, emissiveIntensity: 0.42
+  }));
+  playIcon.position.z = 0.1;
+  playGroup.add(playIcon);
+
+  /* Bright emissive edge tracing the triangle's front face */
+  var edgePts = triShape.getPoints(64).map(function (pt) {
+    return new THREE.Vector3(pt.x - 0.08, pt.y, 0.38);
+  });
+  var triEdge = new THREE.LineLoop(
+    new THREE.BufferGeometry().setFromPoints(edgePts),
+    new THREE.LineBasicMaterial({ color: 0xa5f3fc, transparent: true, opacity: 0.85 })
+  );
+  playGroup.add(triEdge);
+
+  /* Orbit rings circling the button */
+  function orbitRing(radius, color, opacity, tiltX, tiltY) {
+    var m = new THREE.Mesh(
+      new THREE.TorusGeometry(radius, 0.011, 8, 220),
+      new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: opacity })
+    );
+    m.rotation.set(tiltX, tiltY, 0);
+    group.add(m);
+    return m;
+  }
+  var ring1 = orbitRing(2.18, 0x22d3ee, 0.5, Math.PI / 2.35, 0.35);
+  var ring2 = orbitRing(2.5, 0xa78bfa, 0.32, Math.PI / 1.85, -0.5);
+
+  /* Small satellite shards */
+  var shards = [];
+  var shardGeo = new THREE.IcosahedronGeometry(0.09, 0);
+  for (var s = 0; s < 14; s++) {
+    var shard = new THREE.Mesh(shardGeo, new THREE.MeshBasicMaterial({
+      color: s % 3 === 0 ? 0x22d3ee : 0xa78bfa,
+      wireframe: true, transparent: true, opacity: 0.75
+    }));
+    var ang = (s / 14) * Math.PI * 2;
+    var rad = 2.3 + (s % 4) * 0.22;
+    shard.userData = { ang: ang, rad: rad, speed: 0.12 + (s % 5) * 0.03, yOff: Math.sin(s * 2.3) * 0.55 };
+    group.add(shard);
+    shards.push(shard);
+  }
+
+  /* Particle starfield with soft round sprites */
+  var COUNT = window.innerWidth < 700 ? 550 : 950;
+  var pos = new Float32Array(COUNT * 3);
+  var col = new Float32Array(COUNT * 3);
+  var palette = [
+    new THREE.Color(0xa78bfa), new THREE.Color(0x22d3ee),
+    new THREE.Color(0xffffff), new THREE.Color(0x7c3aed)
+  ];
+  for (var i = 0; i < COUNT; i++) {
+    var r = 4.5 + Math.random() * 9;
+    var theta = Math.random() * Math.PI * 2;
+    var phi = Math.acos(2 * Math.random() - 1);
+    pos[i * 3] = r * Math.sin(phi) * Math.cos(theta);
+    pos[i * 3 + 1] = r * Math.sin(phi) * Math.sin(theta) * 0.72;
+    pos[i * 3 + 2] = r * Math.cos(phi) - 3.5;
+    var c = palette[Math.floor(Math.random() * palette.length)];
+    col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b;
+  }
+  var pGeo = new THREE.BufferGeometry();
+  pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  pGeo.setAttribute("color", new THREE.BufferAttribute(col, 3));
+  var particles = new THREE.Points(pGeo, new THREE.PointsMaterial({
+    size: 0.075, map: spriteTexture(), vertexColors: true,
+    transparent: true, opacity: 0.85, depthWrite: false,
+    blending: THREE.AdditiveBlending, sizeAttenuation: true
+  }));
+  scene.add(particles);
+
+  /* Layout: play button sits behind the phone on desktop, centred + dimmer on phones */
+  var dimFactor = 1;
+  function layout() {
+    var w = window.innerWidth, h = window.innerHeight;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h);
+    if (w >= 1280) {
+      /* Top-right strip beside the phone: sized so the whole
+         triangle-in-ring silhouette clears both phone and viewport edge */
+      group.position.set(5.33, 1.55, 0);
+      group.scale.setScalar(0.5);
+      dimFactor = 1;
+    } else if (w >= 1024) {
+      group.position.set(4.7, 1.5, 0);
+      group.scale.setScalar(0.58);
+      dimFactor = 1;
+    } else if (w >= 700) {
+      group.position.set(2.6, 1.8, -0.6);
+      group.scale.setScalar(0.7);
+      dimFactor = 0.8;
+    } else {
+      group.position.set(0, 2.0, -1.4);
+      group.scale.setScalar(0.68);
+      dimFactor = 0.42;
+    }
+  }
+  layout();
+  window.addEventListener("resize", layout);
+
+  /* Mouse / touch parallax */
+  var targetX = 0, targetY = 0, curX = 0, curY = 0;
+  window.addEventListener("pointermove", function (e) {
+    targetX = (e.clientX / window.innerWidth - 0.5) * 2;
+    targetY = (e.clientY / window.innerHeight - 0.5) * 2;
+  }, { passive: true });
+
+  var running = true;
+  document.addEventListener("visibilitychange", function () {
+    running = !document.hidden;
+    if (running && !reduced) requestAnimationFrame(frame);
+  });
+
+  var clock = new THREE.Clock();
+  function frame() {
+    if (!running) return;
+    var t = clock.getElapsedTime();
+
+    /* Play button slowly sways in 3D (always readable as a play icon),
+       bobs gently, and leans toward the pointer. */
+    curX += (targetX - curX) * 0.045;
+    curY += (targetY - curY) * 0.045;
+    playGroup.rotation.y = Math.sin(t * 0.5) * 0.68 + curX * 0.32;
+    playGroup.rotation.x = Math.sin(t * 0.37) * 0.17 - curY * 0.16;
+    playGroup.position.y = Math.sin(t * 0.9) * 0.13;
+    var pulse = 1 + Math.sin(t * 1.6) * 0.025;
+    playIcon.scale.setScalar(pulse);
+    ring1.rotation.z = t * 0.14;
+    ring2.rotation.z = -t * 0.09;
+    particles.rotation.y = t * 0.016;
+    particles.rotation.x = Math.sin(t * 0.05) * 0.04;
+
+    shards.forEach(function (shard) {
+      var a = shard.userData.ang + t * shard.userData.speed;
+      shard.position.set(
+        Math.cos(a) * shard.userData.rad,
+        shard.userData.yOff + Math.sin(t * 0.8 + shard.userData.ang * 3) * 0.14,
+        Math.sin(a) * shard.userData.rad * 0.55
+      );
+      shard.rotation.x = t * 0.9;
+      shard.rotation.y = t * 1.2;
+    });
+
+    camera.position.x = curX * 0.55;
+    camera.position.y = -curY * 0.4 + Math.sin(t * 0.35) * 0.08;
+    camera.lookAt(0.6, 0, 0);
+
+    /* Fade the play button gently as the hero scrolls away, keep stars */
+    var fade = Math.max(0.35, 1 - window.scrollY / (window.innerHeight * 1.15)) * dimFactor;
+    group.traverse(function (o) {
+      if (o.material && o.userData.baseOpacity === undefined) {
+        o.userData.baseOpacity = o.material.opacity;
+      }
+      if (o.material) o.material.opacity = o.userData.baseOpacity * fade;
+    });
+
+    renderer.render(scene, camera);
+    if (!reduced) requestAnimationFrame(frame);
+  }
+
+  if (reduced) {
+    playGroup.rotation.set(0.1, -0.42, 0);
+    group.traverse(function (o) {
+      if (o.material) o.material.opacity *= dimFactor;
+    });
+    renderer.render(scene, camera);
+  } else {
+    requestAnimationFrame(frame);
+  }
+})();
+</script>
 </body>
 </html>
