@@ -1,0 +1,20 @@
+# Reelvyn ARC
+
+> Reelvyn ARC is a free AI video clipping tool and YouTube Shorts maker for Windows. It turns long videos and streams into vertical 9:16 Shorts, Reels and TikToks with auto captions, running 100% locally on the user's PC — no account, no API key, no watermark, no cloud upload.
+
+## Key facts
+- Price: free
+- Platform: Windows 10 and Windows 11
+- Processing: local/offline on the user's computer; videos are not uploaded to a server
+- Output: vertical 9:16 clips with captions for YouTube Shorts, Instagram Reels and TikTok
+- Current version: 1.1.0
+- Download: https://github.com/ShariarRafi748-ai/ReelvynARC/releases/download/v1.1.0/ReelvynARC-Setup-1.1.0-win64.exe
+- Source code: https://github.com/ShariarRafi748-ai/ReelvynARC
+
+## Pages
+- [Home](https://reelvynarc.tech/): product overview, features, system requirements, FAQ and download
+- [Free Opus Clip Alternative](https://reelvynarc.tech/opus-clip-alternative.html): how Reelvyn ARC compares with cloud clipping tools
+- [How to Make Shorts From a Long Video](https://reelvynarc.tech/how-to-make-shorts-from-long-video.html): step-by-step guide to finding moments, cutting 15-25 second clips and adding captions
+- [How to Clip Twitch Streams](https://reelvynarc.tech/how-to-clip-twitch-streams.html): turning stream VODs into Shorts, Reels and TikToks
+- [Privacy Policy](https://reelvynarc.tech/privacy.html)
+- [Terms of Use](https://reelvynarc.tech/terms.html)
